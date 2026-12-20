@@ -32,7 +32,7 @@ def weight_map(alpha, W, H):
     return np.array(img, dtype=np.float32) / 255.0
 
 
-def bake(img, rig, frames, loop, seed=0.37):
+def bake(img, rig, frames, loop, out_dir, seed=0.37):
     W, H = img.size
     src = np.array(img, dtype=np.float32)
     alpha = src[:, :, 3] / 255.0
@@ -142,6 +142,5 @@ if __name__ == '__main__':
     ap.add_argument('--frames', type=int, default=24)
     ap.add_argument('--loop', type=float, default=2.4)
     a = ap.parse_args()
-    out_dir = a.out
     rig = json.load(open(a.rig, encoding='utf-8'))
-    bake(Image.open(a.png).convert('RGBA'), rig, a.frames, a.loop)
+    bake(Image.open(a.png).convert('RGBA'), rig, a.frames, a.loop, a.out)

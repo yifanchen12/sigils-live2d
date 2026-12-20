@@ -20,7 +20,8 @@ PREFIX = 56      # GST2 头 + 单 mipmap 描述，RIFF 从 56 开始
 OFF_SIZE = 52
 
 
-def wrap_ctex(png_path, tpl_bytes):
+def wrap_ctex(png_path, tpl_bytes, lossy=0):
+    """lossy>0 时有损 WebP（method 4，快）；0 为无损 method 6（慢但完全还原）。"""
     im = Image.open(png_path)
     if im.mode != 'RGBA':
         im = im.convert('RGBA')
@@ -28,7 +29,10 @@ def wrap_ctex(png_path, tpl_bytes):
     if (im.width, im.height) != (tw, th):
         sys.exit('尺寸不符: %s 是 %dx%d，模板 %dx%d' % (png_path, im.width, im.height, tw, th))
     buf = io.BytesIO()
-    im.save(buf, 'WEBP', lossless=True, quality=100, method=6)
+    if lossy:
+        im.save(buf, 'WEBP', quality=int(lossy), method=4)
+    else:
+        im.save(buf, 'WEBP', lossless=True, quality=100, method=6)
     webp = buf.getvalue()
     head = bytearray(tpl_bytes[:PREFIX])
     struct.pack_into('<I', head, OFF_SIZE, len(webp))
@@ -58,13 +62,14 @@ def main():
         if j.get('frame_count'):
             frames = frames[:j['frame_count']]
         fps = j.get('fps', 10.0)
+        lossy = j.get('lossy', 0)
         tag = j['tag']
         res_paths = []
         for i, fn in enumerate(frames):
             rel = 'anim/%s_%03d.ctex' % (tag, i)
             local = os.path.join(work, '%s_%03d.ctex' % (tag, i))
             if not (os.path.exists(local) and os.path.getsize(local) > PREFIX + 64):
-                ctex = wrap_ctex(os.path.join(j['frames'], fn), tpl)   # 无损 WebP 较慢，落地后直接复用
+                ctex = wrap_ctex(os.path.join(j['frames'], fn), tpl, lossy)  # WebP 编码较慢，落地后直接复用
                 open(local, 'wb').write(ctex)
             adds.append(('res://' + rel, local))
             res_paths.append('res://' + rel)

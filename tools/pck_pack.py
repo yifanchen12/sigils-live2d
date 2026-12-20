@@ -50,6 +50,7 @@ def main():
     ap.add_argument('--replace', action='append', default=[], metavar='RES=LOCAL')
     ap.add_argument('--add', action='append', default=[], metavar='RES=LOCAL')
     ap.add_argument('--drop', action='append', default=[], metavar='RES')
+    ap.add_argument('--job', help='作业清单 JSON：{"replace":{res:local}, "add":[[res,local],...], "drop":[...]}')
     ap.add_argument('--verify', action='store_true', help='无改动重打包并与原包逐字节比对')
     a = ap.parse_args()
 
@@ -57,6 +58,13 @@ def main():
     entries = idx['entries']
     doff = idx['dir_offset']
     base = struct.unpack_from('<Q', b'', 0)[0] if False else HDR
+
+    # 数百个替换/新增用命令行传会撞 Windows 32767 字符上限，走 --job 清单文件
+    if a.job:
+        job = json.load(open(a.job, encoding='utf-8'))
+        a.replace = list(a.replace) + ['%s=%s' % (k, v) for k, v in (job.get('replace') or {}).items()]
+        a.add = list(a.add) + ['%s=%s' % (r, l) for r, l in (job.get('add') or [])]
+        a.drop = list(a.drop) + list(job.get('drop') or [])
 
     repl, drops = {}, set()
     for s in a.replace:
