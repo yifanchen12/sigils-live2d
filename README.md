@@ -42,7 +42,9 @@ python tools/bake_anim.py portrait.png --rig rig.json --out frames/ --frames 24 
 python tools/make_mod.py make_mod.json      # 生成帧 ctex + AnimatedTexture + 重打 pck
 ```
 
-原理：Godot 的 `AnimatedTexture` 是一种会自己按 `speed` 换帧的 `Texture2D`。把立绘的 `.import` 指向一个 `AnimatedTexture` 文本资源（`.tres`），再把烘焙好的帧当作 `.ctex` 加进包里，**显示逻辑一个字节都不用改**。实测已通过（见 §5）。
+原理：Godot 的 `AnimatedTexture` 是一种会自己换帧的 `Texture2D`。把立绘的 `.import` 指向一个 `AnimatedTexture` 文本资源（`.tres`），再把烘焙好的帧当作 `.ctex` 加进包里，**显示逻辑一个字节都不用改**。实测已通过（见 §5）。
+
+> **帧数建议：游戏内只用 6 帧**（从 24 帧里每 4 帧取 1）。原因是这套构建里 `AnimatedTexture` 实际每 ~1.1 s 才推进一帧、且 `speed` 不生效（§5 实测），24 帧会在游戏里变成 20 多秒一循环、看起来像静止。6 帧 ≈ 6.6 s 一个呼吸周期，观感正好。网页版仍用满 24 帧 / 60 fps。
 
 ## 3. 原理
 
@@ -90,17 +92,26 @@ python tools/debug_big.py 0 42      # -> docs/debug_anchors_big.png
 
 | 步骤 | 结果 |
 | --- | --- |
-| 重打包 `tools/pck_pack.py` | **原包逐字节相同**（`--verify` 自检 sha256） |
-| `.import` 指向 `.tres` | ✅ 生效，日志：`Loading resource: res://assets/art/characters/v3/full/warden.png` → 载入 `res://anim/warden_live.tres` |
+| 重打包 `tools/pck_pack.py` | **原包逐字节相同**（`--verify` 自检 sha256），805 → 812 条目 |
+| `.import` 指向 `.tres` | ✅ 生效。`--verbose` 日志里 `res://assets/art/characters/v3/full/warden.png` 被 remap 到 `res://anim/warden_live.tres`，6 帧 `.ctex` 全部 `Completed load`，零解析报错 |
 | 帧贴图格式 | 新加的 `.ctex` 必须声明为 `type="CompressedTexture2D"`，写成 `Texture2D` 会 `No loader found` |
-| 动画是否跑起来 | ✅ 电影模式录制（`--write-movie`）逐帧取样，24 帧循环在游戏内可见 |
+| 动画是否真的在动 | ✅ 三重验证：纯色探针 6 色依次循环 → 4 帧真实烘焙帧相位切换 → 6 帧成品在录制画面里逐帧可测（每次换帧 9.2~14.0 万像素变化） |
+| 换帧节奏 | ⚠️ 实测 **~1.1 s 一帧**，与 `.tres` 里的 `speed`（1 / 2 / 10 都试过）无关 |
+
+![游戏内 6 帧循环](docs/ingame_proof.png)
+
+（`docs/ingame_loop.gif` 是按实测节奏播放的 GIF；`docs/ingame_proof.png` 是同一段录制里 6 个相位的 5 连排。可以看到剑、红幡、发束、披风的相对位置在变。）
+
+**为什么 `speed` 不起作用**：`AnimatedTexture` 只有在承载它的 `CanvasItem` 真正重绘（`_draw`）时才有机会推进，而这套 UI 对该立绘节点的重绘节奏本身是 ~1 s 一次（录制里把鼠标大幅绕圈、把「画面动效」从简化动画切到完整，都没有让推进变快）。于是「推进速率 = 游戏自己的重绘速率」，`speed` 只决定「这一帧是不是够久该换」，挡在 1 s 的节拍上就永远只是 +1 帧。结论：**别指望在成品包里调 `speed` 调出流畅动画，靠选帧数适配节奏**。
 
 坑与要点：
 
 - `pck_pack.py` 把每个文件写在它**原来的偏移**上，新文件追加到尾部，所以未改动的字节一个都不动
 - 帧贴图尺寸必须与目标贴图完全一致（GST2 头里写着 w/h），否则会画歪；`ctex_pack.py` 会拦住
-- `.tres` 里 `ext_resource` 的类型必须是构造类的实际类型（`CompressedTexture2D`），不是基类
-- 包会变大：24 帧 × 501×905 无损 WebP ≈ 9 MB / 角色。想全 84 人一起上，建议降到 12 帧或改用有损 WebP（`ctex_pack.py --lossy 88`）
+- `.tres` 里 `ext_resource` 的类型必须是构造类的实际类型（`CompressedTexture2D`），不是基类；`id` 要写成 `1_a` 这种 `<int>_<tag>`，写 `f0` 会 `Parse Error: Expected identifier`
+- `.import` 的 `type=` 要放宽成 `"Texture2D"`（保留 `CompressedTexture2D` 会解析失败）
+- `AnimatedTexture` 的 `frame_N/texture` 属性即使写错也不会报错——`ext_resource` 会被“照常加载”，所以「24 帧全部 Completed load」不等于「24 帧都挂上了」，得靠画面来验
+- 包会变大：24 帧 × 501×905 无损 WebP ≈ 9 MB / 角色；成品用的 6 帧 ≈ 2.3 MB。想全 84 人一起上，建议有损 WebP（`ctex_pack.py --lossy 88`，单帧 ~120 KB）
 
 **更好的一条路**：如果手上有 Godot 工程源码，别用烘焙帧——直接挂一个 `ShaderMaterial`（网格在 `MeshInstance2D`/自定义 `CanvasItem` 上），参数用 `TIME` 驱动，效果更细腻也不占包体。本次因为只有导出包，才走贴图替换。
 
@@ -119,6 +130,7 @@ python tools/debug_big.py 0 42      # -> docs/debug_anchors_big.png
 - 贴头部的道具（枝、星盘）在权重图上和头连成一片，极端姿态会跟着歪
 - 网格位移超过原图边缘约 3% 会拉薄，滑杆刻意卡在范围内
 - 游戏内版是循环动画，不跟随鼠标（要跟鼠标得改脚本，那就不是「零脚本合并」了）
+- 游戏内换帧被引擎/UI 的重绘节奏卡在 ~1.1 s 一帧，所以只能用 6 帧做慢呼吸；`speed` 无效，详见 §5
 
 ## 8. URL 参数
 
@@ -140,10 +152,12 @@ index.html              查看器（自包含，无 CDN）
 start.bat               起服务并开浏览器
 models/                 84 张立绘 + wmap/ + index.json
 thumbs/                 选择条缩略图
-docs/                   动作证明、总览、锚点检视图
+docs/                   动作证明、总览、锚点检视图、游戏内实录（ingame_proof.png / ingame_loop.gif）
 tools/                  全管线：拆包→切图→烘焙→校准→重打 pck→游戏内 mod
 rig_overrides.json      18 个人工锚点
 ```
+
+> 打好的 `SigilsAndOaths.pck`（约 383 MB）和原版 pck/exe 都不在仓库里（`*.pck` 已在 `.gitignore` 中）：素材版权不在我这边，也超出 GitHub 单文件建议体积。mod 用法就是 `mod/game/` 下「原版 exe + 新 pck」放一起，双击 exe 即可（见 §5）。
 
 ## 10. 素材与许可
 
