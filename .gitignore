@@ -1,0 +1,15 @@
+# 游戏原始资源与中间产物（体积大、可复现）
+extract/
+pck_raw/
+*.pck
+*.avi
+*.zip
+mod/
+frames/
+frames_*/
+build/
+__pycache__/
+*.pyc
+
+# 本地临时
+*.log

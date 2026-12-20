@@ -1,0 +1,17 @@
+{
+  "_comment": "把烤好的帧序列打进游戏 pck。路径都写绝对路径或相对本文件。",
+  "src_pck": "E:/game/SigilsAndOaths.pck",
+  "index": "tools/pck_index.json",
+  "dump": "pck_raw",
+  "out_pck": "mod/SigilsAndOaths.pck",
+  "work": "mod/build",
+  "jobs": [
+    {
+      "tag": "warden",
+      "import": "assets/art/characters/v3/full/warden.png.import",
+      "template_ctex": "mod/tpl_warden.ctex",
+      "frames": "frames/warden",
+      "fps": 10.0
+    }
+  ]
+}

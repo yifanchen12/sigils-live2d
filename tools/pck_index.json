@@ -1,0 +1,4835 @@
+{
+"dir_offset": 392425936,
+"entries": [
+{
+"path": ".godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn",
+"off": 12458928,
+"size": 14307,
+"flags": 0
+},
+{
+"path": ".godot/exported/133200997/export-4504d935c82919fd59ca5584c60948e8-heroes.res",
+"off": 118524944,
+"size": 2474,
+"flags": 0
+},
+{
+"path": ".godot/exported/133200997/export-5c1d52abe7cbe0066a58f498a25f2c4b-maps.res",
+"off": 118894384,
+"size": 12131,
+"flags": 0
+},
+{
+"path": ".godot/exported/133200997/export-b88cdecd4577b664ad60b626f6cd962b-decks.res",
+"off": 118505472,
+"size": 19462,
+"flags": 0
+},
+{
+"path": ".godot/exported/133200997/export-ffe8a06e5eb4371818d051950543110a-cards.res",
+"off": 118756640,
+"size": 137730,
+"flags": 0
+},
+{
+"path": ".godot/global_script_class_cache.cfg",
+"off": 392355568,
+"size": 2645,
+"flags": 0
+},
+{
+"path": ".godot/imported/SourceHanSerifCN-SemiBold.otf-06d326c61074b134991bb6139450165c.fontdata",
+"off": 310737536,
+"size": 10773710,
+"flags": 0
+},
+{
+"path": ".godot/imported/afterglow-spells-v1.png-0ec42ef54eb1fa94d61a9752a879e8b2.ctex",
+"off": 119640512,
+"size": 2494306,
+"flags": 0
+},
+{
+"path": ".godot/imported/afterglow-traps-weather-v1.png-d29243e3b75ea2a5542ee6c833870890.ctex",
+"off": 122135040,
+"size": 2283692,
+"flags": 0
+},
+{
+"path": ".godot/imported/afterglow-units-v1.png-21b8c7261e26f8fe63082e6debb7dfab.ctex",
+"off": 272347056,
+"size": 552988,
+"flags": 0
+},
+{
+"path": ".godot/imported/afterglow-units-v1.png-620797c6d45da433015135c17da72690.ctex",
+"off": 124418960,
+"size": 2614112,
+"flags": 0
+},
+{
+"path": ".godot/imported/angevin.ogg-79db1e2c0c98a39995d28933de6475f9.oggvorbisstr",
+"off": 382969328,
+"size": 5379574,
+"flags": 0
+},
+{
+"path": ".godot/imported/archer-v2.png-49a98bf69b0d3bc32afe1b5fe3ef3fb4.ctex",
+"off": 0,
+"size": 1052662,
+"flags": 0
+},
+{
+"path": ".godot/imported/archer.png-1e7cbb242669d2871fda0d08c4e1b4ee.ctex",
+"off": 79054176,
+"size": 345266,
+"flags": 0
+},
+{
+"path": ".godot/imported/ash_notary.png-31575827cefa0c4af01fde7d37c14e9a.ctex",
+"off": 79399664,
+"size": 519870,
+"flags": 0
+},
+{
+"path": ".godot/imported/attack.wav-825b62c1f9509f7d19a957a51a526957.sample",
+"off": 388349088,
+"size": 13363,
+"flags": 0
+},
+{
+"path": ".godot/imported/bank_pikeman.png-a5e8bc08216c7ca655c26b32d4e1a697.ctex",
+"off": 79919744,
+"size": 459190,
+"flags": 0
+},
+{
+"path": ".godot/imported/bastion_driller.png-3bf3497df02c3c0b8082873d289d5629.ctex",
+"off": 80379152,
+"size": 402056,
+"flags": 0
+},
+{
+"path": ".godot/imported/bell_winch.png-6de22620be3141fc8c5ad9d344391f64.ctex",
+"off": 81682176,
+"size": 346588,
+"flags": 0
+},
+{
+"path": ".godot/imported/bellfoundry_oracle.png-61e5f774e2ed7bca00fe6f1768101bdd.ctex",
+"off": 80781424,
+"size": 441782,
+"flags": 0
+},
+{
+"path": ".godot/imported/bellroad_captain.png-6166a32b31835701bb8feda3ea40d889.ctex",
+"off": 81223424,
+"size": 458534,
+"flags": 0
+},
+{
+"path": ".godot/imported/bowstring.wav-0bb2082817b293fc090c53f790b9f82f.sample",
+"off": 388365936,
+"size": 13875,
+"flags": 0
+},
+{
+"path": ".godot/imported/bracken_hussar.png-f5ec5bc2599882f1c0950c30d585ae6b.ctex",
+"off": 82028976,
+"size": 552540,
+"flags": 0
+},
+{
+"path": ".godot/imported/breakline_sappers.png-705f2538c8b9c9bc5453adbd884bba06.ctex",
+"off": 82581728,
+"size": 397062,
+"flags": 0
+},
+{
+"path": ".godot/imported/breakwater_guard.png-b1baffbf081db8343eae38c3d4f9535a.ctex",
+"off": 82979008,
+"size": 443102,
+"flags": 0
+},
+{
+"path": ".godot/imported/bronze_watch.png-be0ba8a4c4fca0ab85821258fe2ff56f.ctex",
+"off": 83422320,
+"size": 435900,
+"flags": 0
+},
+{
+"path": ".godot/imported/bulwark.wav-822e4aa610ed8166fa171d0cc744a7e3.sample",
+"off": 388379984,
+"size": 20827,
+"flags": 0
+},
+{
+"path": ".godot/imported/byway_guard.png-2baa24b08357c3c3ab86627b5a8b2e71.ctex",
+"off": 83858432,
+"size": 378314,
+"flags": 0
+},
+{
+"path": ".godot/imported/cairn_colossus.png-1de6c37b9ff15be49bcc44ef9fbfaf4f.ctex",
+"off": 84236960,
+"size": 421014,
+"flags": 0
+},
+{
+"path": ".godot/imported/campaign-armory-v1.png-25e319b81974109e3fddcd67a86a5429.ctex",
+"off": 209212912,
+"size": 1646824,
+"flags": 0
+},
+{
+"path": ".godot/imported/canter.wav-20e2b84714de6965ae7c2aaccce43c86.sample",
+"off": 388400976,
+"size": 15155,
+"flags": 0
+},
+{
+"path": ".godot/imported/carriage_cloak.png-0fea56ee49a248d367d54dd14e232601.ctex",
+"off": 84658192,
+"size": 442828,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-00.png-61be79935c837cca79331aec5dbaa59f.ctex",
+"off": 272900256,
+"size": 216376,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-00.png-e276d466b24ed0e132e1439df8aa7da6.ctex",
+"off": 127033280,
+"size": 1050410,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-01.png-b41432524b4ddf6b06cd3354fda4b0f3.ctex",
+"off": 273116848,
+"size": 193880,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-01.png-ed078cee6c8c9033ae159fda43edb8e3.ctex",
+"off": 128083904,
+"size": 800386,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-02.png-a586a9bf76e8d4797a9f1d42708eda21.ctex",
+"off": 128884512,
+"size": 843796,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-02.png-c942f4630577c7912ba930807fd8fc94.ctex",
+"off": 273310944,
+"size": 207858,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-03.png-3c720eeb8f3bfde6aa694fd06c6e4acf.ctex",
+"off": 129728528,
+"size": 922774,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-03.png-bf4dde30bf2e4433160b30e3518610c9.ctex",
+"off": 273519024,
+"size": 192674,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-04.png-13faf022ba7ca0a8b47474fb8dbe6d87.ctex",
+"off": 130651520,
+"size": 929632,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-04.png-5c733233f1e99e4bf01d9849600adf75.ctex",
+"off": 273711920,
+"size": 214214,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-05.png-6a987d50bbbd8a1c5c89d7d2386ac6af.ctex",
+"off": 273926352,
+"size": 173062,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-05.png-7897bd0fa8e1cf87742cf7de6fd51083.ctex",
+"off": 131581360,
+"size": 817782,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-06.png-40075645275af00accd6994b64655684.ctex",
+"off": 132399360,
+"size": 815486,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-06.png-8dcc89826a0a1ee3f4505751a9a9db70.ctex",
+"off": 274099632,
+"size": 191620,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-07.png-9b1bbb91928e59530e016b0210f9ab9d.ctex",
+"off": 274291472,
+"size": 193310,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-07.png-b575841d324a50b146aac84e5a45f232.ctex",
+"off": 133215056,
+"size": 838468,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-08.png-8490842642f8df44de694fd2d808b322.ctex",
+"off": 134053744,
+"size": 936162,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-08.png-9fcd7850c4e533acdf5c5d6522ed086a.ctex",
+"off": 274484992,
+"size": 227486,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-09.png-3bbd114476755b77314f36e4cdb66952.ctex",
+"off": 134990128,
+"size": 888114,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-09.png-760635a0f4de12edcce093a8d58513c7.ctex",
+"off": 274712688,
+"size": 206002,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-10.png-65002c7ffb157a428c330696576b4e06.ctex",
+"off": 135878464,
+"size": 775056,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-10.png-ec9cf6582d8e33fd61fefd27ac803cb2.ctex",
+"off": 274918912,
+"size": 204944,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-11.png-be2f1d2be4611ef6733aeca3cd54d054.ctex",
+"off": 275124064,
+"size": 184328,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-11.png-e9faf2ec9c5b55f7f87ee4dda307ca15.ctex",
+"off": 136653728,
+"size": 918238,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-12.png-3ef3435e54312e8d61297d9be5a2dec1.ctex",
+"off": 137572176,
+"size": 890980,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-12.png-5b43f3de027e8b9113a8554b9c1eff52.ctex",
+"off": 275308608,
+"size": 201468,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-13.png-0880a0e6921b2284698a8ad5526ef2e7.ctex",
+"off": 138463376,
+"size": 750374,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-13.png-c5382bea672e4dcf31d670b6b3981df7.ctex",
+"off": 275510288,
+"size": 195200,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-14.png-aa663d1a374af908f8eb53411ba4deaf.ctex",
+"off": 139213968,
+"size": 851012,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-14.png-bbc318e5ba7234a804b1d23ad6087871.ctex",
+"off": 275705696,
+"size": 197712,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-15.png-143f5b44b69686825212adb3ef4ee894.ctex",
+"off": 275903616,
+"size": 178774,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-15.png-8bf10fb42374229d5283250c947765aa.ctex",
+"off": 140065200,
+"size": 883274,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-16.png-88eb840c5d23c65b6d62499f6b343947.ctex",
+"off": 276082608,
+"size": 206960,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-16.png-da08b61320641ad89dbd32e181197d7c.ctex",
+"off": 140948688,
+"size": 921378,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-17.png-091d4016ee670989ee56411298482538.ctex",
+"off": 141870288,
+"size": 850224,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-17.png-c407c9780b48e755ac84c43302c7def5.ctex",
+"off": 276289776,
+"size": 181988,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-18.png-289d6729d3ed33f12d9c87a804f1673c.ctex",
+"off": 142720720,
+"size": 885466,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-18.png-72ad35e40918330a3c880648c5d9503a.ctex",
+"off": 276471984,
+"size": 207192,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-19.png-3a6b645d922c0d3f693b8af20f196e33.ctex",
+"off": 143606400,
+"size": 827980,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-19.png-cf1d08ae948e99818f2e6b7642e0539e.ctex",
+"off": 276679392,
+"size": 207520,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-20.png-3046309e70958a3d6e84f853e4a2b109.ctex",
+"off": 276887120,
+"size": 188490,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-20.png-873b13996c3312483d857819f16884ae.ctex",
+"off": 144434592,
+"size": 954238,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-21.png-b35d77a82702d0ee5f621028dfc71859.ctex",
+"off": 277075824,
+"size": 186466,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-21.png-d35a3605dfaadf995977ecf20a6cc2a4.ctex",
+"off": 145389040,
+"size": 849562,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-22.png-8ea8aee2dc94efa9e3393aad87900be8.ctex",
+"off": 146238816,
+"size": 818668,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-22.png-931201a835665287a2456edfef8ca99f.ctex",
+"off": 277262512,
+"size": 217822,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-23.png-33ad4c5ddf0f4e5d667f2381d580e2fc.ctex",
+"off": 147057696,
+"size": 900132,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-23.png-710c8391d01306b586245d46bd20b440.ctex",
+"off": 277480544,
+"size": 195534,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-24.png-a49f2d20fb9e1bb7eacaa5896b19f6e8.ctex",
+"off": 277676288,
+"size": 197184,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-24.png-b075baef415eae73b47bb9e0d5a700d8.ctex",
+"off": 147958048,
+"size": 870602,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-25.png-b5e924a7ab1efcf4fe8684226a44334c.ctex",
+"off": 148828864,
+"size": 915890,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-25.png-e549f84e65d0808509ca17085f78da6f.ctex",
+"off": 277873680,
+"size": 189878,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-26.png-7f192d582ec22e550667909bd3f6ac50.ctex",
+"off": 149744976,
+"size": 901288,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-26.png-88ca8261869e24c1aff8758f4069f23b.ctex",
+"off": 278063776,
+"size": 207760,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-27.png-f192136c8fb425eb39102288c2b68a09.ctex",
+"off": 278271744,
+"size": 77618,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-27.png-f355d2d7ffed127bed4e57b9d0553d8d.ctex",
+"off": 150646480,
+"size": 327410,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-28.png-36887ccbc570211ccfd51e5f532597a5.ctex",
+"off": 278349584,
+"size": 130568,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-28.png-737ccfa00fc0a927703291ece6a638c5.ctex",
+"off": 150974112,
+"size": 649838,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast-seals-v1.png-5610db533ccca9abe42a8d08306b146e.ctex",
+"off": 1052880,
+"size": 1756552,
+"flags": 0
+},
+{
+"path": ".godot/imported/cast.wav-890e81f3fb16de54418f60cfbccbedfa.sample",
+"off": 388416304,
+"size": 20059,
+"flags": 0
+},
+{
+"path": ".godot/imported/cavalry-v2.png-52d628f236e6fb6a315d2badbcacabca.ctex",
+"off": 2809648,
+"size": 955940,
+"flags": 0
+},
+{
+"path": ".godot/imported/cavalry.png-7c78ba1273488d7e30116b10dd416848.ctex",
+"off": 85101232,
+"size": 466762,
+"flags": 0
+},
+{
+"path": ".godot/imported/chalk_courier.png-db81cd58d064ddaac3c41da194b76601.ctex",
+"off": 85568208,
+"size": 535218,
+"flags": 0
+},
+{
+"path": ".godot/imported/chapter-replay-archive-v1.png-51fd56409c0c41dc7347850a9dc5f07a.ctex",
+"off": 210925808,
+"size": 1988460,
+"flags": 0
+},
+{
+"path": ".godot/imported/cinder_coxswain.png-330479fd6b65c666d28c24c214293502.ctex",
+"off": 86103648,
+"size": 507604,
+"flags": 0
+},
+{
+"path": ".godot/imported/cinder_runner.png-9490205b52b9c3ba632b3aa78680e9a0.ctex",
+"off": 86611472,
+"size": 594916,
+"flags": 0
+},
+{
+"path": ".godot/imported/citadel-relief-v1.png-03c10871a3db310ad767321ee5239f07.ctex",
+"off": 16997776,
+"size": 4358394,
+"flags": 0
+},
+{
+"path": ".godot/imported/citadel-v2.png-8e844b1d5625b1d8a19cd4d52ac6fa28.ctex",
+"off": 21356384,
+"size": 3428826,
+"flags": 0
+},
+{
+"path": ".godot/imported/claywatch_sage.png-959ee513d9df3db81dbbba875234f55c.ctex",
+"off": 87206608,
+"size": 413636,
+"flags": 0
+},
+{
+"path": ".godot/imported/clearair.wav-dfa2d95d8c0bb5939d17b1e8b9692475.sample",
+"off": 388436528,
+"size": 20571,
+"flags": 0
+},
+{
+"path": ".godot/imported/clinic-day-v1.png-0300e5298c98fbf115ec7bde7ec343f8.ctex",
+"off": 212914496,
+"size": 2735350,
+"flags": 0
+},
+{
+"path": ".godot/imported/clinic-night-v1.png-17f37b4f5fe731ea9d176707a436d73a.ctex",
+"off": 215650064,
+"size": 2476222,
+"flags": 0
+},
+{
+"path": ".godot/imported/coalroad_broker.png-eee762613fc702115df55f592035e730.ctex",
+"off": 87620464,
+"size": 454896,
+"flags": 0
+},
+{
+"path": ".godot/imported/comet.wav-40c11ac5f3e4a5a90c142511a027ed22.sample",
+"off": 388457264,
+"size": 22659,
+"flags": 0
+},
+{
+"path": ".godot/imported/copper_cistern.png-96f1fb818fdb324829a9ade481bb7a3d.ctex",
+"off": 88075568,
+"size": 508742,
+"flags": 0
+},
+{
+"path": ".godot/imported/copper_gate_requiem.png-d1c0c532706986cc606957d07140bb78.ctex",
+"off": 88584528,
+"size": 463944,
+"flags": 0
+},
+{
+"path": ".godot/imported/council-terrace-day-v1.png-355f837f965f77edc41b1d6d58c1dafe.ctex",
+"off": 218126496,
+"size": 2196936,
+"flags": 0
+},
+{
+"path": ".godot/imported/countercurrent-ward-v1.png-86070efdb4a39edb7ed183cf0ff30e15.ctex",
+"off": 151624160,
+"size": 1571256,
+"flags": 0
+},
+{
+"path": ".godot/imported/crimson-parasol-diviner.png-7373e36299ab00898c242d3627640e8d.ctex",
+"off": 76858304,
+"size": 1038140,
+"flags": 0
+},
+{
+"path": ".godot/imported/crownless_vanguard.png-79d1547a01f2c6134620ee9fff5e3e12.ctex",
+"off": 89048688,
+"size": 532506,
+"flags": 0
+},
+{
+"path": ".godot/imported/defeat.wav-2c373cdad262b5fb9203b05423989caa.sample",
+"off": 388507712,
+"size": 46451,
+"flags": 0
+},
+{
+"path": ".godot/imported/deploy.wav-1dbed48bcf8e5b4223d5b10201e87c68.sample",
+"off": 388554336,
+"size": 16947,
+"flags": 0
+},
+{
+"path": ".godot/imported/eastbridge-v2.png-c7794c6299d2306700bc121980b20af7.ctex",
+"off": 24785424,
+"size": 2490646,
+"flags": 0
+},
+{
+"path": ".godot/imported/eaststreet-day-v1.png-4cf752e0dcc08cc934531435b021359f.ctex",
+"off": 220323664,
+"size": 2935658,
+"flags": 0
+},
+{
+"path": ".godot/imported/evening.ogg-c80d97dcbc6339b67d6a891dff3cc3a6.oggvorbisstr",
+"off": 388571456,
+"size": 3473834,
+"flags": 0
+},
+{
+"path": ".godot/imported/ferry-pikeman-actions.png-2852816917957216bae25e8486fed715.ctex",
+"off": 278480368,
+"size": 150928,
+"flags": 0
+},
+{
+"path": ".godot/imported/ferry_pikeman.png-4fae858941bba2af6a798c199deb0a95.ctex",
+"off": 89581408,
+"size": 557458,
+"flags": 0
+},
+{
+"path": ".godot/imported/field-strokes-v1.png-bec6bee0da7c797961ef5652887b23b4.ctex",
+"off": 3765808,
+"size": 1718862,
+"flags": 0
+},
+{
+"path": ".godot/imported/flare.wav-ca042124945e0589bfa985e4f53431ff.sample",
+"off": 392045472,
+"size": 18779,
+"flags": 0
+},
+{
+"path": ".godot/imported/foundry-night-v1.png-16ff24e37650fc9059fd565ad2103d25.ctex",
+"off": 223259536,
+"size": 2744530,
+"flags": 0
+},
+{
+"path": ".godot/imported/gate_veteran.png-ad72a93baaec90648b474c4050748040.ctex",
+"off": 90139088,
+"size": 474680,
+"flags": 0
+},
+{
+"path": ".godot/imported/glassroad-ambush-v1.png-3c02c2aac0d8507b8af78a0c3f53655d.ctex",
+"off": 153195648,
+"size": 2665300,
+"flags": 0
+},
+{
+"path": ".godot/imported/glassroad-company-v1.png-827644adc0856155cc048d01191b510f.ctex",
+"off": 278631520,
+"size": 598498,
+"flags": 0
+},
+{
+"path": ".godot/imported/glassroad-company-v1.png-f866670efc3aa117d226c44f902403ca.ctex",
+"off": 155861168,
+"size": 2759698,
+"flags": 0
+},
+{
+"path": ".godot/imported/glassroad-edicts-v1.png-5b65af73754813ac047230abead47289.ctex",
+"off": 158621104,
+"size": 2768660,
+"flags": 0
+},
+{
+"path": ".godot/imported/glassroad-reserves-v1.png-ae87e0d7b3c3263de3c8f21518b8ae3a.ctex",
+"off": 161389984,
+"size": 2665246,
+"flags": 0
+},
+{
+"path": ".godot/imported/glassroad_runner.png-f341364370e6c45a45f36bf45a6e1a0b.ctex",
+"off": 90613984,
+"size": 468292,
+"flags": 0
+},
+{
+"path": ".godot/imported/granary_warden.png-961cbeed84b1adf09c51d54b1c4f727e.ctex",
+"off": 91082496,
+"size": 384822,
+"flags": 0
+},
+{
+"path": ".godot/imported/greenwood-relief-v1.png-cd95b4994c932dc02df78e5c7c43d7ce.ctex",
+"off": 27276288,
+"size": 3713830,
+"flags": 0
+},
+{
+"path": ".godot/imported/greenwood-v2.png-6a654c6eb735012b514f3d4bcbcf1271.ctex",
+"off": 30990336,
+"size": 3581070,
+"flags": 0
+},
+{
+"path": ".godot/imported/grove-v2.png-9b89172edc0ff2c4c43c916161eb9968.ctex",
+"off": 5484880,
+"size": 1053296,
+"flags": 0
+},
+{
+"path": ".godot/imported/grove.png-584ca715348ae5beb4a1a58cdca0d6f3.ctex",
+"off": 91467536,
+"size": 504814,
+"flags": 0
+},
+{
+"path": ".godot/imported/guard.wav-7eb78cb53c969b4999f454e9d112e7af.sample",
+"off": 392064416,
+"size": 16435,
+"flags": 0
+},
+{
+"path": ".godot/imported/hammer.wav-9e329bd4735950365ffcf272d5504b68.sample",
+"off": 392081024,
+"size": 28331,
+"flags": 0
+},
+{
+"path": ".godot/imported/harbor-empty-moorings-v1.png-7bb36cef865712e6a23ad0eceddeb098.ctex",
+"off": 34571616,
+"size": 118818,
+"flags": 0
+},
+{
+"path": ".godot/imported/harbor-locked-v1.png-5b077098609f5d1e62fdd953fe3aa710.ctex",
+"off": 226004288,
+"size": 2789204,
+"flags": 0
+},
+{
+"path": ".godot/imported/harbor-open-v1.png-3cd9c9e449d6152cb87019d40f79ea41.ctex",
+"off": 228793712,
+"size": 2754360,
+"flags": 0
+},
+{
+"path": ".godot/imported/harbor-relief-v1.png-c5bf107f9a8c430791162673d823f7b1.ctex",
+"off": 34690672,
+"size": 3365532,
+"flags": 0
+},
+{
+"path": ".godot/imported/harbor-v2.png-1601e5ce437280cf9d8dcfdedb990cee.ctex",
+"off": 38056416,
+"size": 3394764,
+"flags": 0
+},
+{
+"path": ".godot/imported/healer-v2.png-af01cd69c57d4fe234514707a2a3ea6d.ctex",
+"off": 6538384,
+"size": 1254038,
+"flags": 0
+},
+{
+"path": ".godot/imported/healer.png-9faf45a133190b4a3d9a234800b0afde.ctex",
+"off": 91972560,
+"size": 440012,
+"flags": 0
+},
+{
+"path": ".godot/imported/hero_sprites.png-1fd27484632b670177f33c6fe4ee70ae.ctex",
+"off": 287887120,
+"size": 1356844,
+"flags": 0
+},
+{
+"path": ".godot/imported/hero_sprites_cel.png-a5651610d0330409fa32c9518048aeb7.ctex",
+"off": 289244176,
+"size": 1430710,
+"flags": 0
+},
+{
+"path": ".godot/imported/hero_sprites_mature.png-dfe7792cc8831a73086f7d4c0898942b.ctex",
+"off": 290675104,
+"size": 1671856,
+"flags": 0
+},
+{
+"path": ".godot/imported/heroes.png-cd629deca5e16783f16fce853529b526.ctex",
+"off": 281709520,
+"size": 2418304,
+"flags": 0
+},
+{
+"path": ".godot/imported/heroes_cel.png-2874d6e0be19355a7a7603c36d842c48.ctex",
+"off": 284128032,
+"size": 1754788,
+"flags": 0
+},
+{
+"path": ".godot/imported/heroes_mature.png-abdc4bb26239c997247980f3cf0a449f.ctex",
+"off": 285883040,
+"size": 2003858,
+"flags": 0
+},
+{
+"path": ".godot/imported/hinge_lancer.png-59d0b7d51c2231626b891d4ef8b36948.ctex",
+"off": 92412784,
+"size": 503830,
+"flags": 0
+},
+{
+"path": ".godot/imported/hollow-hammer-v1.png-2b84917bf106fa1fe438003742cb4c93.ctex",
+"off": 7792640,
+"size": 663120,
+"flags": 0
+},
+{
+"path": ".godot/imported/home-camp-v067.png-9c5758b5df94e3d9caa713738b87a798.ctex",
+"off": 292347168,
+"size": 1941216,
+"flags": 0
+},
+{
+"path": ".godot/imported/home-harbor-v071.png-46fe6eaa69d896d978c07c75710d3af2.ctex",
+"off": 294288592,
+"size": 2495638,
+"flags": 0
+},
+{
+"path": ".godot/imported/home-sanctuary-v069.png-1998e8ac58debdbd7bfb72edcb071de4.ctex",
+"off": 296784448,
+"size": 1895872,
+"flags": 0
+},
+{
+"path": ".godot/imported/indigo_gate_mage.png-1925021bcd47bde4fdc659ad6c684dd4.ctex",
+"off": 92916832,
+"size": 1128886,
+"flags": 0
+},
+{
+"path": ".godot/imported/kiln_outrider.png-a602929f213be7f41c2afec4dfd462b7.ctex",
+"off": 94045936,
+"size": 443366,
+"flags": 0
+},
+{
+"path": ".godot/imported/kiln_sparks.png-0084282579b3d791eea44d4b0f771074.ctex",
+"off": 94489520,
+"size": 382790,
+"flags": 0
+},
+{
+"path": ".godot/imported/kiln_wardens.png-e2f55325d798eccbb1a0695633dd5648.ctex",
+"off": 94872528,
+"size": 402288,
+"flags": 0
+},
+{
+"path": ".godot/imported/lamp_patrol.png-81804f9ba01c796a77e067a452510373.ctex",
+"off": 95275024,
+"size": 402922,
+"flags": 0
+},
+{
+"path": ".godot/imported/lamplanding-v2.png-be67582bdf8a5efe858016c055dcc5bb.ctex",
+"off": 41451392,
+"size": 2242102,
+"flags": 0
+},
+{
+"path": ".godot/imported/lantern-icon.png-8952a09ecc4e246c67c73b3207698742.ctex",
+"off": 298680528,
+"size": 31308,
+"flags": 0
+},
+{
+"path": ".godot/imported/lantern_bearer.png-160be55b06db98e55ec5f78f3daac25b.ctex",
+"off": 95678160,
+"size": 410796,
+"flags": 0
+},
+{
+"path": ".godot/imported/lantern_surgeon.png-16652a3120f28b6ffe8e7d40129b2756.ctex",
+"off": 96089168,
+"size": 475924,
+"flags": 0
+},
+{
+"path": ".godot/imported/last_bridge_clinic.png-d670896d575a32a7771a7645702feb51.ctex",
+"off": 96565312,
+"size": 446688,
+"flags": 0
+},
+{
+"path": ".godot/imported/levee-orders-v1.png-91f042e1b16e442ffa84cdd5fcf05984.ctex",
+"off": 164055456,
+"size": 2356444,
+"flags": 0
+},
+{
+"path": ".godot/imported/levee-watch-v1.png-0046b51fbad41364a53d8c0243f745e4.ctex",
+"off": 166412112,
+"size": 2397388,
+"flags": 0
+},
+{
+"path": ".godot/imported/levee-watch-v1.png-808b287bb710bb1c5e4d696ad239425b.ctex",
+"off": 279230240,
+"size": 344800,
+"flags": 0
+},
+{
+"path": ".godot/imported/levee_brothers.png-1373716cbd13e2cc2f5e0f4e9f633aa5.ctex",
+"off": 97012208,
+"size": 387446,
+"flags": 0
+},
+{
+"path": ".godot/imported/levee_marshal.png-c01e3a0dd4293382b65e914f1c0d4333.ctex",
+"off": 97399872,
+"size": 486678,
+"flags": 0
+},
+{
+"path": ".godot/imported/linen_lantern.png-3d1c142d9579c85c9d1d15cc7b7b09d1.ctex",
+"off": 97886768,
+"size": 381322,
+"flags": 0
+},
+{
+"path": ".godot/imported/mage-v2.png-44c7b0ff7ec7f567013d453efa342dfc.ctex",
+"off": 8455968,
+"size": 1166498,
+"flags": 0
+},
+{
+"path": ".godot/imported/mage.png-4f19315ce14f163a28666eed658c272e.ctex",
+"off": 98268304,
+"size": 432404,
+"flags": 0
+},
+{
+"path": ".godot/imported/map_biome_props.png-6bd64b36f65c90ce21f64823d10fd3fb.ctex",
+"off": 298763040,
+"size": 1472362,
+"flags": 0
+},
+{
+"path": ".godot/imported/map_ground.png-ac6119b59de32fa782fbda8de0449d41.ctex",
+"off": 300235616,
+"size": 1689540,
+"flags": 0
+},
+{
+"path": ".godot/imported/map_landforms.png-66fe94e13ee2407144f68eef0d7ae895.ctex",
+"off": 301925376,
+"size": 1400290,
+"flags": 0
+},
+{
+"path": ".godot/imported/map_props.png-15d7a9424637829576b5c3986ab60c16.ctex",
+"off": 303325888,
+"size": 1408070,
+"flags": 0
+},
+{
+"path": ".godot/imported/map_props_extra.png-a8c4f50b12d87bbd6a2c496ec467b226.ctex",
+"off": 304734176,
+"size": 1685162,
+"flags": 0
+},
+{
+"path": ".godot/imported/marl_shield.png-1ed77d3515fcf1d09aa211693de0c81f.ctex",
+"off": 98700912,
+"size": 512138,
+"flags": 0
+},
+{
+"path": ".godot/imported/menu.png-72ad240bdc71efc8d31a7b94105447b7.ctex",
+"off": 306419552,
+"size": 1964384,
+"flags": 0
+},
+{
+"path": ".godot/imported/menu_cel.png-9e9c2a96cc4b23e2e42073e5aa136683.ctex",
+"off": 308384128,
+"size": 2308914,
+"flags": 0
+},
+{
+"path": ".godot/imported/mink_watcher.png-ae42338b166acb79785491d0a003be7b.ctex",
+"off": 99213264,
+"size": 450800,
+"flags": 0
+},
+{
+"path": ".godot/imported/mistroll.wav-a5e2762170dda20a689ef35c0eec9806.sample",
+"off": 392109520,
+"size": 21083,
+"flags": 0
+},
+{
+"path": ".godot/imported/moorings-scouts-v1.png-049aaa75bb51d79ffff42213001d22ae.ctex",
+"off": 279575248,
+"size": 261946,
+"flags": 0
+},
+{
+"path": ".godot/imported/moorings-scouts-v1.png-9fd8fd370af9b5ed455e9172dd322edb.ctex",
+"off": 168809712,
+"size": 2484130,
+"flags": 0
+},
+{
+"path": ".godot/imported/moorings-tides-v1.png-13809faba6a4b278b6d3001f08971c30.ctex",
+"off": 171294064,
+"size": 2545724,
+"flags": 0
+},
+{
+"path": ".godot/imported/moorings-veterans-v1.png-20abaf026f56eb58f7278ee67ad4d81d.ctex",
+"off": 279837408,
+"size": 192820,
+"flags": 0
+},
+{
+"path": ".godot/imported/moorings-veterans-v1.png-d239da9ba46822493571d19e6af2f659.ctex",
+"off": 173840000,
+"size": 2458326,
+"flags": 0
+},
+{
+"path": ".godot/imported/moorings-works-v1.png-7b48541e5a955c03d03898cfa586e0f2.ctex",
+"off": 176298560,
+"size": 2512070,
+"flags": 0
+},
+{
+"path": ".godot/imported/moth_cavalry.png-3fbb5faf2cecff0b2478526bf46e0fe8.ctex",
+"off": 99664272,
+"size": 486248,
+"flags": 0
+},
+{
+"path": ".godot/imported/move.wav-bb24903c9a699e9f79b09a2a866951b5.sample",
+"off": 392130768,
+"size": 9739,
+"flags": 0
+},
+{
+"path": ".godot/imported/night_surveyor.png-8651194d322562640e22fde5c694fe7d.ctex",
+"off": 100150736,
+"size": 474836,
+"flags": 0
+},
+{
+"path": ".godot/imported/northbank-memorial-v1.png-1a671b076da164f1c62734aa9b291793.ctex",
+"off": 231548288,
+"size": 2541842,
+"flags": 0
+},
+{
+"path": ".godot/imported/northbank-mill-morning-v1.png-f5a1289c1b0bf17c90f57d1787da7c11.ctex",
+"off": 234090368,
+"size": 2273074,
+"flags": 0
+},
+{
+"path": ".godot/imported/northbank-mill-v1.png-e36012ba9f7718827e879f1223059bd9.ctex",
+"off": 236363680,
+"size": 2201128,
+"flags": 0
+},
+{
+"path": ".godot/imported/northbank-v2.png-9f8900da51e3671b6946d29a55757bb9.ctex",
+"off": 43693712,
+"size": 2771706,
+"flags": 0
+},
+{
+"path": ".godot/imported/oathroad_mender.png-0a0e6bb56429751134b7660f1ceee823.ctex",
+"off": 100625792,
+"size": 484696,
+"flags": 0
+},
+{
+"path": ".godot/imported/oldfurnace-day-v1.png-6ce5edd4c2a661f90e8702ba869256d9.ctex",
+"off": 238565024,
+"size": 2778166,
+"flags": 0
+},
+{
+"path": ".godot/imported/paperlights.wav-16ff7105630ee49df2e97def18fe12dc.sample",
+"off": 392140672,
+"size": 22403,
+"flags": 0
+},
+{
+"path": ".godot/imported/personal-lorn-shed-v070.png-c1019d7226c83d98985c3e4b15261165.ctex",
+"off": 241343408,
+"size": 2004438,
+"flags": 0
+},
+{
+"path": ".godot/imported/pilgrim-marches-v1.png-88e3c31b0dce37a646f21f904c98a1fa.ctex",
+"off": 280030448,
+"size": 446714,
+"flags": 0
+},
+{
+"path": ".godot/imported/pilgrim-marches-v1.png-d38a98e5a14379a9b8837f333de4e630.ctex",
+"off": 178810848,
+"size": 2543354,
+"flags": 0
+},
+{
+"path": ".godot/imported/pilgrim-salvos-v1.png-e66c35e9f50711a3303ad85ab05fe9bd.ctex",
+"off": 181354416,
+"size": 2569342,
+"flags": 0
+},
+{
+"path": ".godot/imported/pilgrim-wards-v1.png-dcb8200e835f7e862a9da0012c51b4b6.ctex",
+"off": 183923968,
+"size": 2313230,
+"flags": 0
+},
+{
+"path": ".godot/imported/pilgrim-watch-v1.png-1a932e2be183153123be2559656d01ed.ctex",
+"off": 186237408,
+"size": 2483682,
+"flags": 0
+},
+{
+"path": ".godot/imported/pilgrim-watch-v1.png-22b4b66c4a01ea296b774b5a56046431.ctex",
+"off": 280477376,
+"size": 172296,
+"flags": 0
+},
+{
+"path": ".godot/imported/pump-closed-v1.png-a833bfe57f861496946ea406e239058f.ctex",
+"off": 243350864,
+"size": 2577582,
+"flags": 0
+},
+{
+"path": ".godot/imported/pump-open-v1.png-6ef9350955069b023ac9bbf21725a983.ctex",
+"off": 245928656,
+"size": 2435910,
+"flags": 0
+},
+{
+"path": ".godot/imported/pyromancer-v2.png-da0a9127fd2074bb280f666ba48ef5b9.ctex",
+"off": 9622688,
+"size": 755506,
+"flags": 0
+},
+{
+"path": ".godot/imported/pyromancer.png-b56d3faf74289e7b2f83a28797dda877.ctex",
+"off": 101110704,
+"size": 463120,
+"flags": 0
+},
+{
+"path": ".godot/imported/quarry_bugler.png-e1466a1b5f0e198851b25e48e2894c94.ctex",
+"off": 101574032,
+"size": 387836,
+"flags": 0
+},
+{
+"path": ".godot/imported/quartermaster-desk-v1.png-699212eee88c8e52873e6f4e719897b8.ctex",
+"off": 248364784,
+"size": 2076902,
+"flags": 0
+},
+{
+"path": ".godot/imported/quartermaster.png-c0604f2aea29fdc09d73911c7640305e.ctex",
+"off": 101962080,
+"size": 393928,
+"flags": 0
+},
+{
+"path": ".godot/imported/quay_lantern.png-b0b4b56f71364acb864d722bbe918471.ctex",
+"off": 102356224,
+"size": 839440,
+"flags": 0
+},
+{
+"path": ".godot/imported/quay_salver.png-fef759d2dc8e015eeabe77a945320b7f.ctex",
+"off": 103195872,
+"size": 439060,
+"flags": 0
+},
+{
+"path": ".godot/imported/rain_saddle.png-a349e7ec719e13f492cd2543b07473f0.ctex",
+"off": 103635152,
+"size": 488208,
+"flags": 0
+},
+{
+"path": ".godot/imported/rainfall.wav-f42bc41ae2fe5c24f2033efde570a70b.sample",
+"off": 392163248,
+"size": 21379,
+"flags": 0
+},
+{
+"path": ".godot/imported/redroof-day-v1.png-9792d3912d8a0f15d9f6d36e2ace3b18.ctex",
+"off": 250441920,
+"size": 2493444,
+"flags": 0
+},
+{
+"path": ".godot/imported/reed_harrier.png-23291a7662f9a54074f39e921e40a1d9.ctex",
+"off": 104651792,
+"size": 375824,
+"flags": 0
+},
+{
+"path": ".godot/imported/reed_scout.png-cdcd054f56137b086295d0ae86417050.ctex",
+"off": 105027824,
+"size": 300326,
+"flags": 0
+},
+{
+"path": ".godot/imported/reed_watch.png-d2fd86a324c433568291593e1e3b9470.ctex",
+"off": 105328368,
+"size": 486270,
+"flags": 0
+},
+{
+"path": ".godot/imported/reedglass_bow.png-a479c68c4e0c9c855facb083d779fe25.ctex",
+"off": 104123568,
+"size": 528016,
+"flags": 0
+},
+{
+"path": ".godot/imported/reference-characters-v1.png-3cb5f46367c39af15277791bdcbf714e.ctex",
+"off": 280690064,
+"size": 123062,
+"flags": 0
+},
+{
+"path": ".godot/imported/reference-characters-v1.png-9eaa5ba5fb39fc6b7514705deeac77d2.ctex",
+"off": 188736128,
+"size": 766384,
+"flags": 0
+},
+{
+"path": ".godot/imported/return-morning-v1.png-eaf8f8cf849369b87abc4e68f9a923a6.ctex",
+"off": 252935584,
+"size": 2360850,
+"flags": 0
+},
+{
+"path": ".godot/imported/ridge_archer.png-e0ddb685b87a6e13930e87e0ab6ca00d.ctex",
+"off": 105814848,
+"size": 371780,
+"flags": 0
+},
+{
+"path": ".godot/imported/ridge_courier.png-d51bbd8425a2e4980291e4fb60752f23.ctex",
+"off": 106186848,
+"size": 440448,
+"flags": 0
+},
+{
+"path": ".godot/imported/ridge_listener.png-b2bd9a4a317bee3f2ac082192b2e98df.ctex",
+"off": 106627504,
+"size": 442280,
+"flags": 0
+},
+{
+"path": ".godot/imported/ridge_pioneer.png-edcddb3dc5693f957599b7189fe22db8.ctex",
+"off": 107070000,
+"size": 322344,
+"flags": 0
+},
+{
+"path": ".godot/imported/ridgepass-relief-v1.png-1189d55491ca4a8b158e757c2ba7c499.ctex",
+"off": 46465632,
+"size": 5530120,
+"flags": 0
+},
+{
+"path": ".godot/imported/ridgepass-v2.png-af7ac74d283c569201b7db757457ed1b.ctex",
+"off": 51995968,
+"size": 3018204,
+"flags": 0
+},
+{
+"path": ".godot/imported/rime.wav-906a1d02aefa723ffb510a2a345ee1cd.sample",
+"off": 392184800,
+"size": 21083,
+"flags": 0
+},
+{
+"path": ".godot/imported/rising_oath_watch.png-548c304c4cb53db36e085c4dcbaae7a3.ctex",
+"off": 107392560,
+"size": 513374,
+"flags": 0
+},
+{
+"path": ".godot/imported/rivals-a-v073.png-de35a77ffc7c1a9fe93bfff9f26b60b8.ctex",
+"off": 321523072,
+"size": 2098344,
+"flags": 0
+},
+{
+"path": ".godot/imported/rivals-b-v073.png-c4f083644611ae04348e2027341e9182.ctex",
+"off": 323621632,
+"size": 1992390,
+"flags": 0
+},
+{
+"path": ".godot/imported/river-signatures-v1.png-3aa4ccfdb06779778fadb142925d30ec.ctex",
+"off": 10378416,
+"size": 2080298,
+"flags": 0
+},
+{
+"path": ".godot/imported/river_wasp.png-853302a25e939a2cf3a404e3adcc8b69.ctex",
+"off": 107906144,
+"size": 436022,
+"flags": 0
+},
+{
+"path": ".godot/imported/rivergate-relief-v1.png-03375e9dda4177c35e96bc0fda40bfe2.ctex",
+"off": 55014384,
+"size": 3025376,
+"flags": 0
+},
+{
+"path": ".godot/imported/rivergate-v2.png-8abd7ba958020990a6f05efe91365577.ctex",
+"off": 58039968,
+"size": 3498146,
+"flags": 0
+},
+{
+"path": ".godot/imported/rook_pickets.png-a7aa7a4055b773e88e3b17122bb329d4.ctex",
+"off": 108342384,
+"size": 288694,
+"flags": 0
+},
+{
+"path": ".godot/imported/saltband_surgeon.png-79f3744d987e42a77fe049d10cadd68e.ctex",
+"off": 108631296,
+"size": 360930,
+"flags": 0
+},
+{
+"path": ".godot/imported/saltfield_runner.png-81a1288b5c4f0f6aa50323b642b5c008.ctex",
+"off": 108992448,
+"size": 343462,
+"flags": 0
+},
+{
+"path": ".godot/imported/saltlane-v2.png-76e79941bbb1fa88575a884d76ea8304.ctex",
+"off": 61538336,
+"size": 2565818,
+"flags": 0
+},
+{
+"path": ".godot/imported/saltlane-yard-v1.png-af6b26d7abbc6a3c8e03f96c21fd4962.ctex",
+"off": 255296656,
+"size": 2142418,
+"flags": 0
+},
+{
+"path": ".godot/imported/sandbar_physician.png-746a7ec9062ce65c90de90a3e3c0ce4c.ctex",
+"off": 109336128,
+"size": 394582,
+"flags": 0
+},
+{
+"path": ".godot/imported/school-day-v1.png-9bcb1f867a2139b1c4a5bac6823977b4.ctex",
+"off": 257439296,
+"size": 3106102,
+"flags": 0
+},
+{
+"path": ".godot/imported/school-night-v1.png-125a08ec9b9b2ce0413134e594884d00.ctex",
+"off": 260545616,
+"size": 2731960,
+"flags": 0
+},
+{
+"path": ".godot/imported/school-ward-night-v1.png-dcab3e37041551d7d272d498c4f9dceb.ctex",
+"off": 263277792,
+"size": 2160222,
+"flags": 0
+},
+{
+"path": ".godot/imported/scribe_warden.png-c671bf2d34d7b827cc5e9b3df76f3f4f.ctex",
+"off": 109730928,
+"size": 469618,
+"flags": 0
+},
+{
+"path": ".godot/imported/shale_lancer.png-e90a4618fc5aee3569d829051160d991.ctex",
+"off": 110200768,
+"size": 438786,
+"flags": 0
+},
+{
+"path": ".godot/imported/shoal_arbalest.png-001a413525a4ff60d889c92d3d163469.ctex",
+"off": 110639776,
+"size": 441322,
+"flags": 0
+},
+{
+"path": ".godot/imported/shore_medic.png-9d2ea9a13a3288de6e54f3dcd9829366.ctex",
+"off": 111081312,
+"size": 526692,
+"flags": 0
+},
+{
+"path": ".godot/imported/shrike_saddler.png-81497eb48bf983bd09ed3c4bfb43fd94.ctex",
+"off": 111608224,
+"size": 500618,
+"flags": 0
+},
+{
+"path": ".godot/imported/sill_physician.png-98fcab19e637d45e9cdc0c5b45fbd4d0.ctex",
+"off": 112109056,
+"size": 451840,
+"flags": 0
+},
+{
+"path": ".godot/imported/silver_bulwark.png-8e49990afdfede833db23307eefe2cfe.ctex",
+"off": 112561104,
+"size": 1378632,
+"flags": 0
+},
+{
+"path": ".godot/imported/skylens_sentinel.png-0bdc2970870c86b6053b17f7ad3f57fc.ctex",
+"off": 113939952,
+"size": 490112,
+"flags": 0
+},
+{
+"path": ".godot/imported/slate_quartermaster.png-62217963fdbee8101d3c25972b1ea170.ctex",
+"off": 114430272,
+"size": 476474,
+"flags": 0
+},
+{
+"path": ".godot/imported/snowfall.wav-51d9f381cde585b2c3e472f739034f4a.sample",
+"off": 392206048,
+"size": 21635,
+"flags": 0
+},
+{
+"path": ".godot/imported/span-kit-v1.png-6139740a9c2a2afde63d92e6246bec85.ctex",
+"off": 189504032,
+"size": 2312666,
+"flags": 0
+},
+{
+"path": ".godot/imported/spear-v2.png-dbf56b282a8e04af9ac513f82d88c459.ctex",
+"off": 12473248,
+"size": 1112072,
+"flags": 0
+},
+{
+"path": ".godot/imported/spear.png-f5c0b1ea8365a016196c905b8190b70a.ctex",
+"off": 114906960,
+"size": 463576,
+"flags": 0
+},
+{
+"path": ".godot/imported/spells-v1.png-7997aea574602e3f83fa8f3f84023644.ctex",
+"off": 191816912,
+"size": 2213276,
+"flags": 0
+},
+{
+"path": ".godot/imported/spells_1.png-b695d8d3bc0413803eb28d545f9ed336.ctex",
+"off": 325614240,
+"size": 2450174,
+"flags": 0
+},
+{
+"path": ".godot/imported/spells_1_cel.png-566bdb5f54e81d179bbaa270e75faaa6.ctex",
+"off": 328064624,
+"size": 2375284,
+"flags": 0
+},
+{
+"path": ".godot/imported/spells_2.png-48cea683f558f6a29f541617c328b52c.ctex",
+"off": 330440128,
+"size": 2481894,
+"flags": 0
+},
+{
+"path": ".godot/imported/spells_2_cel.png-eacf1add1f00cc7e26ca9942a8d0e2a5.ctex",
+"off": 332922240,
+"size": 1916364,
+"flags": 0
+},
+{
+"path": ".godot/imported/spillway-v2.png-c42bad76778f7096a5f14a54c4a4ee22.ctex",
+"off": 64109472,
+"size": 2553728,
+"flags": 0
+},
+{
+"path": ".godot/imported/sprout.wav-694bfece79923d7c16ec7200a3ef76e5.sample",
+"off": 392227856,
+"size": 21379,
+"flags": 0
+},
+{
+"path": ".godot/imported/storm_saddle.png-2359fa0ed3925488f297d00298662781.ctex",
+"off": 115370752,
+"size": 544660,
+"flags": 0
+},
+{
+"path": ".godot/imported/sunbreak.wav-dfe7e5d3c575b329eab3b81a18a5ce95.sample",
+"off": 392249408,
+"size": 21891,
+"flags": 0
+},
+{
+"path": ".godot/imported/sunbreak_column.png-ce09a103108ae41d569a63558d2f9120.ctex",
+"off": 115915632,
+"size": 518286,
+"flags": 0
+},
+{
+"path": ".godot/imported/sunspire-relief-v1.png-14ed287c558f1cd480e33a05bd89bbed.ctex",
+"off": 66663408,
+"size": 4198830,
+"flags": 0
+},
+{
+"path": ".godot/imported/sunspire-v2.png-e0ac9c6d34b18811f3dcc77817fb94d9.ctex",
+"off": 70862448,
+"size": 3377406,
+"flags": 0
+},
+{
+"path": ".godot/imported/sword-v2.png-c5c4436907e60933f175200abadcfb8a.ctex",
+"off": 13585536,
+"size": 867830,
+"flags": 0
+},
+{
+"path": ".godot/imported/sword.png-e529877f92e853594caa0c74a69616cc.ctex",
+"off": 116434128,
+"size": 331150,
+"flags": 0
+},
+{
+"path": ".godot/imported/tactics_1.png-da5d3d2c0b828e73a7e40fa6248415f2.ctex",
+"off": 334838816,
+"size": 2541396,
+"flags": 0
+},
+{
+"path": ".godot/imported/tactics_1_cel.png-e722b088237664a1e070abf5f8f4bcb6.ctex",
+"off": 337380432,
+"size": 2281348,
+"flags": 0
+},
+{
+"path": ".godot/imported/tactics_2.png-19c88cce3a7e7b6e0a7ece07232d594d.ctex",
+"off": 339662000,
+"size": 2570492,
+"flags": 0
+},
+{
+"path": ".godot/imported/tactics_2_cel.png-7b4e4272e27fe6d63fde7b77931dd82c.ctex",
+"off": 342232704,
+"size": 2331286,
+"flags": 0
+},
+{
+"path": ".godot/imported/terrain_1.png-10e6325686a6a7605ced994461246ae7.ctex",
+"off": 344564208,
+"size": 2584942,
+"flags": 0
+},
+{
+"path": ".godot/imported/terrain_2.png-667e272d02c6b10b99c1ea7174429ce1.ctex",
+"off": 347149360,
+"size": 2408490,
+"flags": 0
+},
+{
+"path": ".godot/imported/terrain_3.png-f0a3b1cc8a5641482fc5a45142bc47f8.ctex",
+"off": 349558064,
+"size": 2886834,
+"flags": 0
+},
+{
+"path": ".godot/imported/tidegate-spells-v1.png-0cd9715abc6a9f0e15a7e5d192659537.ctex",
+"off": 194030400,
+"size": 2331542,
+"flags": 0
+},
+{
+"path": ".godot/imported/tidegate-traps-weather-v1.png-6626eb53c701e0a4252b09598c17b98e.ctex",
+"off": 196362160,
+"size": 2488928,
+"flags": 0
+},
+{
+"path": ".godot/imported/tidegate-units-v1.png-7c4012391c8b75ba2da238bb52521d5d.ctex",
+"off": 198851312,
+"size": 2459454,
+"flags": 0
+},
+{
+"path": ".godot/imported/tidegate-units-v1.png-c4ef33d42b9f25fe036a85ca1b7e4e59.ctex",
+"off": 280813360,
+"size": 499566,
+"flags": 0
+},
+{
+"path": ".godot/imported/tower-valve-v1.png-0f871942b774959ea94bf144ce5e834e.ctex",
+"off": 265448336,
+"size": 2012040,
+"flags": 0
+},
+{
+"path": ".godot/imported/towergate-v2.png-01923acb2bcd88b5922b01c211cacd0e.ctex",
+"off": 74240064,
+"size": 2618020,
+"flags": 0
+},
+{
+"path": ".godot/imported/trail_cel.png-a53300f4270aa9418e6366d6c06b2a94.ctex",
+"off": 352445120,
+"size": 2449504,
+"flags": 0
+},
+{
+"path": ".godot/imported/trap.wav-d86ed52d54d7b4551feb7c481f29fe29.sample",
+"off": 392271472,
+"size": 12811,
+"flags": 0
+},
+{
+"path": ".godot/imported/traps-forest-v1.png-3c2f219691cfdda601e759ee6e1a2a29.ctex",
+"off": 201310976,
+"size": 2357420,
+"flags": 0
+},
+{
+"path": ".godot/imported/turn.wav-e42ca8e229d279f19979a42626872605.sample",
+"off": 392284448,
+"size": 18011,
+"flags": 0
+},
+{
+"path": ".godot/imported/undertow_knight.png-83ee4a4e5421282eeefbfd268e6f8be5.ctex",
+"off": 116765488,
+"size": 378766,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_portraits_1.png-36902a56396f915d15c60dbd054c378f.ctex",
+"off": 357352992,
+"size": 2066644,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_portraits_2.png-c856978329b05c4669a7737d0b734ab9.ctex",
+"off": 359419856,
+"size": 2161736,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_portraits_cel_1.png-0375fe89abcd70014a29942befde5b9f.ctex",
+"off": 361581808,
+"size": 1888992,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_portraits_cel_2.png-2cf2cb4ae86c1d482aa4a140c782d98f.ctex",
+"off": 363471024,
+"size": 1957996,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_sprites.png-03fcbfff351193e336d4ff5d1781c203.ctex",
+"off": 365444576,
+"size": 1839140,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_sprites_cel_1.png-6edb716cebc01e7905ce3343c14fb5a8.ctex",
+"off": 367283936,
+"size": 1630006,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_sprites_cel_2.png-7b72af8e4b5c859d7fcf73781b8fa57d.ctex",
+"off": 368914160,
+"size": 1679270,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_sprites_mature_1.png-0936eef1fc9fd072b5298ba05a37ab67.ctex",
+"off": 370593648,
+"size": 1591514,
+"flags": 0
+},
+{
+"path": ".godot/imported/unit_sprites_mature_2.png-1ee27693472fd687c206fdb18c09e880.ctex",
+"off": 372185392,
+"size": 1730658,
+"flags": 0
+},
+{
+"path": ".godot/imported/units.png-4ff1f00cc85bacde4608ba94ab5fe2a1.ctex",
+"off": 354894832,
+"size": 2457948,
+"flags": 0
+},
+{
+"path": ".godot/imported/victory.wav-d893d32ad919f27e15cf04d35e288b78.sample",
+"off": 392302624,
+"size": 48499,
+"flags": 0
+},
+{
+"path": ".godot/imported/warden-dialogue-v1.png-69c3e8862d0217d02b8910667fe5903b.ctex",
+"off": 267476752,
+"size": 1758664,
+"flags": 0
+},
+{
+"path": ".godot/imported/warden-v2.png-9f7915c47807145b3af119cbf840917e.ctex",
+"off": 14453584,
+"size": 792540,
+"flags": 0
+},
+{
+"path": ".godot/imported/warden.png-0d69bf55485336f5d7f3cfc1242ad1eb.ctex",
+"off": 117144464,
+"size": 456964,
+"flags": 0
+},
+{
+"path": ".godot/imported/warfront-effects-v1.png-393fb30d43947417efe762b6f656db75.ctex",
+"off": 203668608,
+"size": 2725734,
+"flags": 0
+},
+{
+"path": ".godot/imported/warfront-units-v1.png-0fd827c7daf419dbf2fedf54fa794736.ctex",
+"off": 281313136,
+"size": 396166,
+"flags": 0
+},
+{
+"path": ".godot/imported/warfront-units-v1.png-4e237a1856e2678c97a089be00d6929e.ctex",
+"off": 206394560,
+"size": 2507416,
+"flags": 0
+},
+{
+"path": ".godot/imported/waterpass-day-v1.png-451a27536a828f839148050775dac09e.ctex",
+"off": 269235632,
+"size": 3111212,
+"flags": 0
+},
+{
+"path": ".godot/imported/weather-cels-v1.png-f08c4183050f16e0ad0c43ed10240b0e.ctex",
+"off": 15246336,
+"size": 1751224,
+"flags": 0
+},
+{
+"path": ".godot/imported/weather_1.png-4f9bdbe1c2fd3b5c309a896a488eae19.ctex",
+"off": 373916288,
+"size": 2276362,
+"flags": 0
+},
+{
+"path": ".godot/imported/weather_1_cel.png-31ba0e5d02f7eba75f177b91622dafd9.ctex",
+"off": 376192864,
+"size": 2067878,
+"flags": 0
+},
+{
+"path": ".godot/imported/weather_2.png-1deb5b25238617fa998cc75fd960d6c6.ctex",
+"off": 378260960,
+"size": 2456910,
+"flags": 0
+},
+{
+"path": ".godot/imported/weather_2_cel.png-c48a56c84bc08e016df4ecbda724c139.ctex",
+"off": 380718080,
+"size": 2251026,
+"flags": 0
+},
+{
+"path": ".godot/imported/white-feather-oracle.png-c3ef7b1a7f9c2771787bd477d2b9f055.ctex",
+"off": 77903824,
+"size": 1150114,
+"flags": 0
+},
+{
+"path": ".godot/imported/whitecord_marshal.png-e11b4057eba58e1dfb4f016347a5bd02.ctex",
+"off": 117601648,
+"size": 461232,
+"flags": 0
+},
+{
+"path": ".godot/imported/willow.wav-60bd189fc4f9ece254a316760aee588a.sample",
+"off": 310694224,
+"size": 23683,
+"flags": 0
+},
+{
+"path": ".godot/imported/willow_outlook.png-c878944f885692ff5af78519e43637f5.ctex",
+"off": 118063088,
+"size": 350636,
+"flags": 0
+},
+{
+"path": ".godot/imported/windrush.wav-31ce5023ce67f773cac9284faba62221.sample",
+"off": 310718080,
+"size": 19291,
+"flags": 0
+},
+{
+"path": ".godot/uid_cache.bin",
+"off": 392404352,
+"size": 20256,
+"flags": 0
+},
+{
+"path": "assets/art/actions/archer-v2.png.import",
+"off": 1052672,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/actions/cast-seals-v1.png.import",
+"off": 2809440,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/actions/cavalry-v2.png.import",
+"off": 3765600,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/actions/field-strokes-v1.png.import",
+"off": 5484672,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/actions/grove-v2.png.import",
+"off": 6538176,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/actions/healer-v2.png.import",
+"off": 7792432,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/actions/hollow-hammer-v1.png.import",
+"off": 8455760,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/actions/mage-v2.png.import",
+"off": 9622480,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/actions/pyromancer-v2.png.import",
+"off": 10378208,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/actions/river-signatures-v1.png.import",
+"off": 12458720,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/actions/spear-v2.png.import",
+"off": 13585328,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/actions/sword-v2.png.import",
+"off": 14453376,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/actions/warden-v2.png.import",
+"off": 15246128,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/actions/weather-cels-v1.png.import",
+"off": 16997568,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/citadel-relief-v1.png.import",
+"off": 21356176,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/citadel-v2.png.import",
+"off": 24785216,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/eastbridge-v2.png.import",
+"off": 27276080,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/greenwood-relief-v1.png.import",
+"off": 30990128,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/greenwood-v2.png.import",
+"off": 34571408,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/harbor-empty-moorings-v1.png.import",
+"off": 34690448,
+"size": 212,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/harbor-relief-v1.png.import",
+"off": 38056208,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/harbor-v2.png.import",
+"off": 41451184,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/lamplanding-v2.png.import",
+"off": 43693504,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/northbank-v2.png.import",
+"off": 46465424,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/ridgepass-relief-v1.png.import",
+"off": 51995760,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/ridgepass-v2.png.import",
+"off": 55014176,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/rivergate-relief-v1.png.import",
+"off": 58039760,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/rivergate-v2.png.import",
+"off": 61538128,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/saltlane-v2.png.import",
+"off": 64104160,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/spillway-v2.png.import",
+"off": 66663200,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/sunspire-relief-v1.png.import",
+"off": 70862240,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/sunspire-v2.png.import",
+"off": 74239856,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/battlefields/towergate-v2.png.import",
+"off": 76858096,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v2/crimson-parasol-diviner.png.import",
+"off": 77896448,
+"size": 211,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v2/white-feather-oracle.png.import",
+"off": 79053952,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/archer.png.import",
+"off": 79399456,
+"size": 193,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/ash_notary.png.import",
+"off": 79919536,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bank_pikeman.png.import",
+"off": 80378944,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bastion_driller.png.import",
+"off": 80781216,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bell_winch.png.import",
+"off": 82028768,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bellfoundry_oracle.png.import",
+"off": 81223216,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bellroad_captain.png.import",
+"off": 81681968,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bracken_hussar.png.import",
+"off": 82581520,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/breakline_sappers.png.import",
+"off": 82978800,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/breakwater_guard.png.import",
+"off": 83422112,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/bronze_watch.png.import",
+"off": 83858224,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/byway_guard.png.import",
+"off": 84236752,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/cairn_colossus.png.import",
+"off": 84657984,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/carriage_cloak.png.import",
+"off": 85101024,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/cavalry.png.import",
+"off": 85568000,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/chalk_courier.png.import",
+"off": 86103440,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/cinder_coxswain.png.import",
+"off": 86611264,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/cinder_runner.png.import",
+"off": 87206400,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/claywatch_sage.png.import",
+"off": 87620256,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/coalroad_broker.png.import",
+"off": 88075360,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/copper_cistern.png.import",
+"off": 88584320,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/copper_gate_requiem.png.import",
+"off": 89048480,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/crownless_vanguard.png.import",
+"off": 89581200,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/ferry_pikeman.png.import",
+"off": 90138880,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/gate_veteran.png.import",
+"off": 90613776,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/glassroad_runner.png.import",
+"off": 91082288,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/granary_warden.png.import",
+"off": 91467328,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/grove.png.import",
+"off": 91972352,
+"size": 193,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/healer.png.import",
+"off": 92412576,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/hinge_lancer.png.import",
+"off": 92916624,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/indigo_gate_mage.png.import",
+"off": 94045728,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/kiln_outrider.png.import",
+"off": 94489312,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/kiln_sparks.png.import",
+"off": 94872320,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/kiln_wardens.png.import",
+"off": 95274816,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/lamp_patrol.png.import",
+"off": 95677952,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/lantern_bearer.png.import",
+"off": 96088960,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/lantern_surgeon.png.import",
+"off": 96565104,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/last_bridge_clinic.png.import",
+"off": 97012000,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/levee_brothers.png.import",
+"off": 97399664,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/levee_marshal.png.import",
+"off": 97886560,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/linen_lantern.png.import",
+"off": 98268096,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/mage.png.import",
+"off": 98700720,
+"size": 192,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/marl_shield.png.import",
+"off": 99213056,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/mink_watcher.png.import",
+"off": 99664064,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/moth_cavalry.png.import",
+"off": 100150528,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/night_surveyor.png.import",
+"off": 100625584,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/oathroad_mender.png.import",
+"off": 101110496,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/pyromancer.png.import",
+"off": 101573824,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/quarry_bugler.png.import",
+"off": 101961872,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/quartermaster.png.import",
+"off": 102356016,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/quay_lantern.png.import",
+"off": 103195664,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/quay_salver.png.import",
+"off": 103634944,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/rain_saddle.png.import",
+"off": 104123360,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/reed_harrier.png.import",
+"off": 105027616,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/reed_scout.png.import",
+"off": 105328160,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/reed_watch.png.import",
+"off": 105814640,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/reedglass_bow.png.import",
+"off": 104651584,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/ridge_archer.png.import",
+"off": 106186640,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/ridge_courier.png.import",
+"off": 106627296,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/ridge_listener.png.import",
+"off": 107069792,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/ridge_pioneer.png.import",
+"off": 107392352,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/rising_oath_watch.png.import",
+"off": 107905936,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/river_wasp.png.import",
+"off": 108342176,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/rook_pickets.png.import",
+"off": 108631088,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/saltband_surgeon.png.import",
+"off": 108992240,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/saltfield_runner.png.import",
+"off": 109335920,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/sandbar_physician.png.import",
+"off": 109730720,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/scribe_warden.png.import",
+"off": 110200560,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/shale_lancer.png.import",
+"off": 110639568,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/shoal_arbalest.png.import",
+"off": 111081104,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/shore_medic.png.import",
+"off": 111608016,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/shrike_saddler.png.import",
+"off": 112108848,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/sill_physician.png.import",
+"off": 112560896,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/silver_bulwark.png.import",
+"off": 113939744,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/skylens_sentinel.png.import",
+"off": 114430064,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/slate_quartermaster.png.import",
+"off": 114906752,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/spear.png.import",
+"off": 115370544,
+"size": 193,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/storm_saddle.png.import",
+"off": 115915424,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/sunbreak_column.png.import",
+"off": 116433920,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/sword.png.import",
+"off": 116765280,
+"size": 194,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/undertow_knight.png.import",
+"off": 117144256,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/warden.png.import",
+"off": 117601440,
+"size": 194,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/whitecord_marshal.png.import",
+"off": 118062880,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/characters/v3/full/willow_outlook.png.import",
+"off": 118413728,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/afterglow-spells-v1.png.import",
+"off": 122134832,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/afterglow-traps-weather-v1.png.import",
+"off": 124418736,
+"size": 215,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/afterglow-units-v1.png.import",
+"off": 127033072,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-00.png.import",
+"off": 128083696,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-01.png.import",
+"off": 128884304,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-02.png.import",
+"off": 129728320,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-03.png.import",
+"off": 130651312,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-04.png.import",
+"off": 131581152,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-05.png.import",
+"off": 132399152,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-06.png.import",
+"off": 133214848,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-07.png.import",
+"off": 134053536,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-08.png.import",
+"off": 134989920,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-09.png.import",
+"off": 135878256,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-10.png.import",
+"off": 136653520,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-11.png.import",
+"off": 137571968,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-12.png.import",
+"off": 138463168,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-13.png.import",
+"off": 139213760,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-14.png.import",
+"off": 140064992,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-15.png.import",
+"off": 140948480,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-16.png.import",
+"off": 141870080,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-17.png.import",
+"off": 142720512,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-18.png.import",
+"off": 143606192,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-19.png.import",
+"off": 144434384,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-20.png.import",
+"off": 145388832,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-21.png.import",
+"off": 146238608,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-22.png.import",
+"off": 147057488,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-23.png.import",
+"off": 147957840,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-24.png.import",
+"off": 148828656,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-25.png.import",
+"off": 149744768,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-26.png.import",
+"off": 150646272,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-27.png.import",
+"off": 150973904,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/cast-28.png.import",
+"off": 151623952,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/countercurrent-ward-v1.png.import",
+"off": 153195424,
+"size": 211,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/glassroad-ambush-v1.png.import",
+"off": 155860960,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/glassroad-company-v1.png.import",
+"off": 158620880,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/glassroad-edicts-v1.png.import",
+"off": 161389776,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/glassroad-reserves-v1.png.import",
+"off": 164055232,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/levee-orders-v1.png.import",
+"off": 166411904,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/levee-watch-v1.png.import",
+"off": 168809504,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/moorings-scouts-v1.png.import",
+"off": 171293856,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/moorings-tides-v1.png.import",
+"off": 173839792,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/moorings-veterans-v1.png.import",
+"off": 176298336,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/moorings-works-v1.png.import",
+"off": 178810640,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/pilgrim-marches-v1.png.import",
+"off": 181354208,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/pilgrim-salvos-v1.png.import",
+"off": 183923760,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/pilgrim-wards-v1.png.import",
+"off": 186237200,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/pilgrim-watch-v1.png.import",
+"off": 188721104,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/reference-characters-v1.png.import",
+"off": 189502512,
+"size": 212,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/span-kit-v1.png.import",
+"off": 191816704,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/spells-v1.png.import",
+"off": 194030192,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/tidegate-spells-v1.png.import",
+"off": 196361952,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/tidegate-traps-weather-v1.png.import",
+"off": 198851088,
+"size": 214,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/tidegate-units-v1.png.import",
+"off": 201310768,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/traps-forest-v1.png.import",
+"off": 203668400,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/warfront-effects-v1.png.import",
+"off": 206394352,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/expansion/warfront-units-v1.png.import",
+"off": 208901984,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/hero_sprites.png.import",
+"off": 289243968,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/hero_sprites_cel.png.import",
+"off": 290674896,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/hero_sprites_mature.png.import",
+"off": 292346960,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/heroes.png.import",
+"off": 284127824,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/heroes_cel.png.import",
+"off": 285882832,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/heroes_mature.png.import",
+"off": 287886912,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/home-camp-v067.png.import",
+"off": 294288384,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/home-harbor-v071.png.import",
+"off": 296784240,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/home-sanctuary-v069.png.import",
+"off": 298680320,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/lantern-icon.png",
+"off": 392358224,
+"size": 46114,
+"flags": 0
+},
+{
+"path": "assets/art/lantern-icon.png.import",
+"off": 298711840,
+"size": 200,
+"flags": 0
+},
+{
+"path": "assets/art/lantern-windows.ico",
+"off": 298712048,
+"size": 46526,
+"flags": 0
+},
+{
+"path": "assets/art/map_biome_props.png.import",
+"off": 300235408,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/map_ground.png.import",
+"off": 301925168,
+"size": 199,
+"flags": 0
+},
+{
+"path": "assets/art/map_landforms.png.import",
+"off": 303325680,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/map_props.png.import",
+"off": 304733968,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/map_props_extra.png.import",
+"off": 306419344,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/menu.png.import",
+"off": 308383936,
+"size": 192,
+"flags": 0
+},
+{
+"path": "assets/art/menu_cel.png.import",
+"off": 310693056,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/campaign-armory-v1.png.import",
+"off": 210859744,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/chapter-replay-archive-v1.png.import",
+"off": 212914272,
+"size": 214,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/clinic-day-v1.png.import",
+"off": 215649856,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/clinic-night-v1.png.import",
+"off": 218126288,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/council-terrace-day-v1.png.import",
+"off": 220323440,
+"size": 211,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/eaststreet-day-v1.png.import",
+"off": 223259328,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/foundry-night-v1.png.import",
+"off": 226004080,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/harbor-locked-v1.png.import",
+"off": 228793504,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/harbor-open-v1.png.import",
+"off": 231548080,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/northbank-memorial-v1.png.import",
+"off": 234090144,
+"size": 210,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/northbank-mill-morning-v1.png.import",
+"off": 236363456,
+"size": 213,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/northbank-mill-v1.png.import",
+"off": 238564816,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/oldfurnace-day-v1.png.import",
+"off": 241343200,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/personal-lorn-shed-v070.png.import",
+"off": 243347856,
+"size": 211,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/pump-closed-v1.png.import",
+"off": 245928448,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/pump-open-v1.png.import",
+"off": 248364576,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/quartermaster-desk-v1.png.import",
+"off": 250441696,
+"size": 210,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/redroof-day-v1.png.import",
+"off": 252935376,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/return-morning-v1.png.import",
+"off": 255296448,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/saltlane-yard-v1.png.import",
+"off": 257439088,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/school-day-v1.png.import",
+"off": 260545408,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/school-night-v1.png.import",
+"off": 263277584,
+"size": 203,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/school-ward-night-v1.png.import",
+"off": 265438016,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/tower-valve-v1.png.import",
+"off": 267460384,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/warden-dialogue-v1.png.import",
+"off": 269235424,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/narrative/waterpass-day-v1.png.import",
+"off": 272346848,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/afterglow-units-v1.png.import",
+"off": 272900048,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-00.png.import",
+"off": 273116640,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-01.png.import",
+"off": 273310736,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-02.png.import",
+"off": 273518816,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-03.png.import",
+"off": 273711712,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-04.png.import",
+"off": 273926144,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-05.png.import",
+"off": 274099424,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-06.png.import",
+"off": 274291264,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-07.png.import",
+"off": 274484784,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-08.png.import",
+"off": 274712480,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-09.png.import",
+"off": 274918704,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-10.png.import",
+"off": 275123856,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-11.png.import",
+"off": 275308400,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-12.png.import",
+"off": 275510080,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-13.png.import",
+"off": 275705488,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-14.png.import",
+"off": 275903408,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-15.png.import",
+"off": 276082400,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-16.png.import",
+"off": 276289568,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-17.png.import",
+"off": 276471776,
+"size": 194,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-18.png.import",
+"off": 276679184,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-19.png.import",
+"off": 276886912,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-20.png.import",
+"off": 277075616,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-21.png.import",
+"off": 277262304,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-22.png.import",
+"off": 277480336,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-23.png.import",
+"off": 277676080,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-24.png.import",
+"off": 277873472,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-25.png.import",
+"off": 278063568,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-26.png.import",
+"off": 278271536,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-27.png.import",
+"off": 278349376,
+"size": 196,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/cast-28.png.import",
+"off": 278480160,
+"size": 195,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/ferry-pikeman-actions.png.import",
+"off": 278631296,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/glassroad-company-v1.png.import",
+"off": 279230032,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/levee-watch-v1.png.import",
+"off": 279575040,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/moorings-scouts-v1.png.import",
+"off": 279837200,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/moorings-veterans-v1.png.import",
+"off": 280030240,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/pilgrim-marches-v1.png.import",
+"off": 280477168,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/pilgrim-watch-v1.png.import",
+"off": 280649680,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/reference-characters-v1.png.import",
+"off": 280813136,
+"size": 212,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/tidegate-units-v1.png.import",
+"off": 281312928,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/pieces/warfront-units-v1.png.import",
+"off": 281709312,
+"size": 206,
+"flags": 0
+},
+{
+"path": "assets/art/rivals-a-v073.png.import",
+"off": 323621424,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/rivals-b-v073.png.import",
+"off": 325614032,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/spells_1.png.import",
+"off": 328064416,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/spells_1_cel.png.import",
+"off": 330439920,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/spells_2.png.import",
+"off": 332922032,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/spells_2_cel.png.import",
+"off": 334838608,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/tactics_1.png.import",
+"off": 337380224,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/tactics_1_cel.png.import",
+"off": 339661792,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/tactics_2.png.import",
+"off": 342232496,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/tactics_2_cel.png.import",
+"off": 344564000,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/terrain_1.png.import",
+"off": 347149152,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/terrain_2.png.import",
+"off": 349557856,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/terrain_3.png.import",
+"off": 352444912,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/trail_cel.png.import",
+"off": 354894624,
+"size": 197,
+"flags": 0
+},
+{
+"path": "assets/art/unit_portraits_1.png.import",
+"off": 359419648,
+"size": 205,
+"flags": 0
+},
+{
+"path": "assets/art/unit_portraits_2.png.import",
+"off": 361581600,
+"size": 204,
+"flags": 0
+},
+{
+"path": "assets/art/unit_portraits_cel_1.png.import",
+"off": 363470800,
+"size": 209,
+"flags": 0
+},
+{
+"path": "assets/art/unit_portraits_cel_2.png.import",
+"off": 365429024,
+"size": 208,
+"flags": 0
+},
+{
+"path": "assets/art/unit_sprites.png.import",
+"off": 367283728,
+"size": 201,
+"flags": 0
+},
+{
+"path": "assets/art/unit_sprites_cel_1.png.import",
+"off": 368913952,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/unit_sprites_cel_2.png.import",
+"off": 370593440,
+"size": 207,
+"flags": 0
+},
+{
+"path": "assets/art/unit_sprites_mature_1.png.import",
+"off": 372185168,
+"size": 210,
+"flags": 0
+},
+{
+"path": "assets/art/unit_sprites_mature_2.png.import",
+"off": 373916064,
+"size": 210,
+"flags": 0
+},
+{
+"path": "assets/art/units.png.import",
+"off": 357352784,
+"size": 194,
+"flags": 0
+},
+{
+"path": "assets/art/weather_1.png.import",
+"off": 376192656,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/weather_1_cel.png.import",
+"off": 378260752,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/art/weather_2.png.import",
+"off": 380717872,
+"size": 198,
+"flags": 0
+},
+{
+"path": "assets/art/weather_2_cel.png.import",
+"off": 382969120,
+"size": 202,
+"flags": 0
+},
+{
+"path": "assets/audio/MUSIC-CREDITS.txt",
+"off": 310693264,
+"size": 956,
+"flags": 0
+},
+{
+"path": "assets/audio/angevin.ogg.import",
+"off": 388348912,
+"size": 174,
+"flags": 0
+},
+{
+"path": "assets/audio/attack.wav.import",
+"off": 388362464,
+"size": 152,
+"flags": 0
+},
+{
+"path": "assets/audio/bowstring.wav.import",
+"off": 388379824,
+"size": 156,
+"flags": 0
+},
+{
+"path": "assets/audio/bulwark.wav.import",
+"off": 388400816,
+"size": 153,
+"flags": 0
+},
+{
+"path": "assets/audio/canter.wav.import",
+"off": 388416144,
+"size": 152,
+"flags": 0
+},
+{
+"path": "assets/audio/cast.wav.import",
+"off": 388436368,
+"size": 151,
+"flags": 0
+},
+{
+"path": "assets/audio/clearair.wav.import",
+"off": 388457104,
+"size": 154,
+"flags": 0
+},
+{
+"path": "assets/audio/comet.wav.import",
+"off": 388479936,
+"size": 152,
+"flags": 0
+},
+{
+"path": "assets/audio/defeat.wav.import",
+"off": 388554176,
+"size": 152,
+"flags": 0
+},
+{
+"path": "assets/audio/deploy.wav.import",
+"off": 388571296,
+"size": 153,
+"flags": 0
+},
+{
+"path": "assets/audio/evening.ogg.import",
+"off": 392045296,
+"size": 175,
+"flags": 0
+},
+{
+"path": "assets/audio/flare.wav.import",
+"off": 392064256,
+"size": 151,
+"flags": 0
+},
+{
+"path": "assets/audio/guard.wav.import",
+"off": 392080864,
+"size": 152,
+"flags": 0
+},
+{
+"path": "assets/audio/hammer.wav.import",
+"off": 392109360,
+"size": 153,
+"flags": 0
+},
+{
+"path": "assets/audio/mistroll.wav.import",
+"off": 392130608,
+"size": 155,
+"flags": 0
+},
+{
+"path": "assets/audio/move.wav.import",
+"off": 392140512,
+"size": 151,
+"flags": 0
+},
+{
+"path": "assets/audio/paperlights.wav.import",
+"off": 392163088,
+"size": 158,
+"flags": 0
+},
+{
+"path": "assets/audio/rainfall.wav.import",
+"off": 392184640,
+"size": 154,
+"flags": 0
+},
+{
+"path": "assets/audio/rime.wav.import",
+"off": 392205888,
+"size": 151,
+"flags": 0
+},
+{
+"path": "assets/audio/snowfall.wav.import",
+"off": 392227696,
+"size": 154,
+"flags": 0
+},
+{
+"path": "assets/audio/sprout.wav.import",
+"off": 392249248,
+"size": 152,
+"flags": 0
+},
+{
+"path": "assets/audio/sunbreak.wav.import",
+"off": 392271312,
+"size": 154,
+"flags": 0
+},
+{
+"path": "assets/audio/trap.wav.import",
+"off": 392284288,
+"size": 151,
+"flags": 0
+},
+{
+"path": "assets/audio/turn.wav.import",
+"off": 392302464,
+"size": 151,
+"flags": 0
+},
+{
+"path": "assets/audio/victory.wav.import",
+"off": 392351136,
+"size": 154,
+"flags": 0
+},
+{
+"path": "assets/audio/willow.wav.import",
+"off": 310717920,
+"size": 153,
+"flags": 0
+},
+{
+"path": "assets/audio/windrush.wav.import",
+"off": 310737376,
+"size": 155,
+"flags": 0
+},
+{
+"path": "assets/fonts/SourceHanSerif-LICENSE.txt",
+"off": 298758576,
+"size": 4463,
+"flags": 0
+},
+{
+"path": "assets/fonts/SourceHanSerifCN-SemiBold.otf.import",
+"off": 321511248,
+"size": 182,
+"flags": 0
+},
+{
+"path": "data/campaign.json",
+"off": 118447760,
+"size": 30752,
+"flags": 0
+},
+{
+"path": "data/cards.tres.remap",
+"off": 392351920,
+"size": 98,
+"flags": 0
+},
+{
+"path": "data/decks.tres.remap",
+"off": 392351696,
+"size": 98,
+"flags": 0
+},
+{
+"path": "data/heroes.tres.remap",
+"off": 392351808,
+"size": 99,
+"flags": 0
+},
+{
+"path": "data/maps.tres.remap",
+"off": 392352032,
+"size": 97,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_01.json",
+"off": 208909472,
+"size": 37335,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_02.json",
+"off": 209020976,
+"size": 32460,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_03.json",
+"off": 208984560,
+"size": 36408,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_04.json",
+"off": 208946816,
+"size": 37737,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_05.json",
+"off": 118527424,
+"size": 46959,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_06.json",
+"off": 118574384,
+"size": 45181,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_07.json",
+"off": 118619568,
+"size": 82081,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_08.json",
+"off": 118701664,
+"size": 54968,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_09.json",
+"off": 118906976,
+"size": 53376,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_10.json",
+"off": 118960352,
+"size": 31803,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_11.json",
+"off": 118992160,
+"size": 42740,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_12.json",
+"off": 119034912,
+"size": 26837,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_13.json",
+"off": 119061760,
+"size": 34885,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_14.json",
+"off": 119096656,
+"size": 23796,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_15.json",
+"off": 119120464,
+"size": 41004,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_16.json",
+"off": 119161472,
+"size": 18972,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_17.json",
+"off": 118478512,
+"size": 26950,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/chapter_18.json",
+"off": 119180448,
+"size": 41114,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/personal_lorn_01.json",
+"off": 119221568,
+"size": 35472,
+"flags": 0
+},
+{
+"path": "data/narrative/chapters/personal_miri_01.json",
+"off": 119257040,
+"size": 48626,
+"flags": 0
+},
+{
+"path": "data/narrative/codex.json",
+"off": 119615040,
+"size": 25457,
+"flags": 0
+},
+{
+"path": "data/personal_chapters.json",
+"off": 118906528,
+"size": 447,
+"flags": 0
+},
+{
+"path": "project.binary",
+"off": 392424608,
+"size": 1216,
+"flags": 0
+},
+{
+"path": "scenes/main.tscn.remap",
+"off": 392351296,
+"size": 97,
+"flags": 0
+},
+{
+"path": "scripts/ai_lethal_plan.gd.remap",
+"off": 392355392,
+"size": 49,
+"flags": 0
+},
+{
+"path": "scripts/ai_lethal_plan.gdc",
+"off": 321519056,
+"size": 4005,
+"flags": 0
+},
+{
+"path": "scripts/art_library.gd.remap",
+"off": 392355456,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/art_library.gdc",
+"off": 365429232,
+"size": 15340,
+"flags": 0
+},
+{
+"path": "scripts/battle.gd.remap",
+"off": 392354192,
+"size": 41,
+"flags": 0
+},
+{
+"path": "scripts/battle.gdc",
+"off": 209053440,
+"size": 42235,
+"flags": 0
+},
+{
+"path": "scripts/battle_hand_zone.gd.remap",
+"off": 392351456,
+"size": 51,
+"flags": 0
+},
+{
+"path": "scripts/battle_hand_zone.gdc",
+"off": 77896672,
+"size": 7139,
+"flags": 0
+},
+{
+"path": "scripts/battle_peek.gd.remap",
+"off": 392351408,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/battle_peek.gdc",
+"off": 64104368,
+"size": 5094,
+"flags": 0
+},
+{
+"path": "scripts/battle_ribbon.gd.remap",
+"off": 392355344,
+"size": 48,
+"flags": 0
+},
+{
+"path": "scripts/battle_ribbon.gdc",
+"off": 321511440,
+"size": 7606,
+"flags": 0
+},
+{
+"path": "scripts/battle_snapshot.gd.remap",
+"off": 392355504,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/battle_snapshot.gdc",
+"off": 388480096,
+"size": 27608,
+"flags": 0
+},
+{
+"path": "scripts/battlefield_art.gd.remap",
+"off": 392354576,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/battlefield_art.gdc",
+"off": 210859952,
+"size": 7966,
+"flags": 0
+},
+{
+"path": "scripts/blue_tide.gdshader",
+"off": 388362624,
+"size": 3310,
+"flags": 0
+},
+{
+"path": "scripts/board_view.gd.remap",
+"off": 392355296,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/board_view.gdc",
+"off": 280649888,
+"size": 40164,
+"flags": 0
+},
+{
+"path": "scripts/campaign.gd.remap",
+"off": 392355248,
+"size": 43,
+"flags": 0
+},
+{
+"path": "scripts/campaign.gdc",
+"off": 267464608,
+"size": 12144,
+"flags": 0
+},
+{
+"path": "scripts/campaign_armory.gd.remap",
+"off": 392355184,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/campaign_armory.gdc",
+"off": 267460592,
+"size": 4014,
+"flags": 0
+},
+{
+"path": "scripts/campaign_armory_view.gd.remap",
+"off": 392355120,
+"size": 55,
+"flags": 0
+},
+{
+"path": "scripts/campaign_armory_view.gdc",
+"off": 265438240,
+"size": 10081,
+"flags": 0
+},
+{
+"path": "scripts/campaign_difficulty.gd.remap",
+"off": 392355056,
+"size": 54,
+"flags": 0
+},
+{
+"path": "scripts/campaign_difficulty.gdc",
+"off": 243348080,
+"size": 2772,
+"flags": 0
+},
+{
+"path": "scripts/campaign_field_view.gd.remap",
+"off": 392354992,
+"size": 54,
+"flags": 0
+},
+{
+"path": "scripts/campaign_field_view.gdc",
+"off": 210913728,
+"size": 12068,
+"flags": 0
+},
+{
+"path": "scripts/campaign_requisition.gd.remap",
+"off": 392354928,
+"size": 55,
+"flags": 0
+},
+{
+"path": "scripts/campaign_requisition.gdc",
+"off": 210911376,
+"size": 2341,
+"flags": 0
+},
+{
+"path": "scripts/campaign_session.gd.remap",
+"off": 392354864,
+"size": 51,
+"flags": 0
+},
+{
+"path": "scripts/campaign_session.gdc",
+"off": 210898272,
+"size": 13089,
+"flags": 0
+},
+{
+"path": "scripts/campaign_store.gd.remap",
+"off": 392354800,
+"size": 49,
+"flags": 0
+},
+{
+"path": "scripts/campaign_store.gdc",
+"off": 210888224,
+"size": 10048,
+"flags": 0
+},
+{
+"path": "scripts/card_data.gd.remap",
+"off": 392354752,
+"size": 44,
+"flags": 0
+},
+{
+"path": "scripts/card_data.gdc",
+"off": 210887600,
+"size": 610,
+"flags": 0
+},
+{
+"path": "scripts/card_draw_presentation.gd.remap",
+"off": 392354688,
+"size": 57,
+"flags": 0
+},
+{
+"path": "scripts/card_draw_presentation.gdc",
+"off": 210879296,
+"size": 8300,
+"flags": 0
+},
+{
+"path": "scripts/card_names.gd.remap",
+"off": 392354640,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/card_names.gdc",
+"off": 210867920,
+"size": 11373,
+"flags": 0
+},
+{
+"path": "scripts/card_search.gd.remap",
+"off": 392354096,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/card_search.gdc",
+"off": 189502736,
+"size": 1283,
+"flags": 0
+},
+{
+"path": "scripts/card_view.gd.remap",
+"off": 392354048,
+"size": 44,
+"flags": 0
+},
+{
+"path": "scripts/card_view.gdc",
+"off": 188721312,
+"size": 14816,
+"flags": 0
+},
+{
+"path": "scripts/cast_art.gd.remap",
+"off": 392351648,
+"size": 43,
+"flags": 0
+},
+{
+"path": "scripts/cast_art.gdc",
+"off": 118424912,
+"size": 22835,
+"flags": 0
+},
+{
+"path": "scripts/chapter_replay_view.gd.remap",
+"off": 392351584,
+"size": 54,
+"flags": 0
+},
+{
+"path": "scripts/chapter_replay_view.gdc",
+"off": 118416752,
+"size": 8154,
+"flags": 0
+},
+{
+"path": "scripts/character_archive.gd.remap",
+"off": 392351520,
+"size": 52,
+"flags": 0
+},
+{
+"path": "scripts/character_archive.gdc",
+"off": 118413936,
+"size": 2802,
+"flags": 0
+},
+{
+"path": "scripts/character_archive_view.gd.remap",
+"off": 392353984,
+"size": 57,
+"flags": 0
+},
+{
+"path": "scripts/character_archive_view.gdc",
+"off": 119606032,
+"size": 8996,
+"flags": 0
+},
+{
+"path": "scripts/character_art.gd.remap",
+"off": 392353936,
+"size": 48,
+"flags": 0
+},
+{
+"path": "scripts/character_art.gdc",
+"off": 119600912,
+"size": 5105,
+"flags": 0
+},
+{
+"path": "scripts/control_objective.gd.remap",
+"off": 392353872,
+"size": 52,
+"flags": 0
+},
+{
+"path": "scripts/control_objective.gdc",
+"off": 119594400,
+"size": 6509,
+"flags": 0
+},
+{
+"path": "scripts/deck_data.gd.remap",
+"off": 392353824,
+"size": 44,
+"flags": 0
+},
+{
+"path": "scripts/deck_data.gdc",
+"off": 119592864,
+"size": 1522,
+"flags": 0
+},
+{
+"path": "scripts/deck_editor.gd.remap",
+"off": 392353776,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/deck_editor.gdc",
+"off": 119569248,
+"size": 23601,
+"flags": 0
+},
+{
+"path": "scripts/deck_shelf.gd.remap",
+"off": 392353728,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/deck_shelf.gdc",
+"off": 119557424,
+"size": 11823,
+"flags": 0
+},
+{
+"path": "scripts/deck_store.gd.remap",
+"off": 392353680,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/deck_store.gdc",
+"off": 119549264,
+"size": 8153,
+"flags": 0
+},
+{
+"path": "scripts/effect_forecast.gd.remap",
+"off": 392353616,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/effect_forecast.gdc",
+"off": 119535872,
+"size": 13378,
+"flags": 0
+},
+{
+"path": "scripts/enemy_reach.gd.remap",
+"off": 392353568,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/enemy_reach.gdc",
+"off": 119533008,
+"size": 2851,
+"flags": 0
+},
+{
+"path": "scripts/fatigue_warning.gd.remap",
+"off": 392353504,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/fatigue_warning.gdc",
+"off": 119530016,
+"size": 2987,
+"flags": 0
+},
+{
+"path": "scripts/field_guide.gd.remap",
+"off": 392353456,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/field_guide.gdc",
+"off": 119518032,
+"size": 11981,
+"flags": 0
+},
+{
+"path": "scripts/field_orders.gd.remap",
+"off": 392353408,
+"size": 47,
+"flags": 0
+},
+{
+"path": "scripts/field_orders.gdc",
+"off": 119511296,
+"size": 6732,
+"flags": 0
+},
+{
+"path": "scripts/formation_cards.gd.remap",
+"off": 392353344,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/formation_cards.gdc",
+"off": 119507184,
+"size": 4098,
+"flags": 0
+},
+{
+"path": "scripts/formation_risk.gd.remap",
+"off": 392353280,
+"size": 49,
+"flags": 0
+},
+{
+"path": "scripts/formation_risk.gdc",
+"off": 119502384,
+"size": 4787,
+"flags": 0
+},
+{
+"path": "scripts/game_audio.gd.remap",
+"off": 392353232,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/game_audio.gdc",
+"off": 119496912,
+"size": 5467,
+"flags": 0
+},
+{
+"path": "scripts/game_theme.gd.remap",
+"off": 392353184,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/game_theme.gdc",
+"off": 119494176,
+"size": 2734,
+"flags": 0
+},
+{
+"path": "scripts/hero_data.gd.remap",
+"off": 392353136,
+"size": 44,
+"flags": 0
+},
+{
+"path": "scripts/hero_data.gdc",
+"off": 119493264,
+"size": 903,
+"flags": 0
+},
+{
+"path": "scripts/history_navigation.gd.remap",
+"off": 392353072,
+"size": 53,
+"flags": 0
+},
+{
+"path": "scripts/history_navigation.gdc",
+"off": 119489168,
+"size": 4092,
+"flags": 0
+},
+{
+"path": "scripts/home_lobby.gd.remap",
+"off": 392353024,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/home_lobby.gdc",
+"off": 119481808,
+"size": 7357,
+"flags": 0
+},
+{
+"path": "scripts/lore_book.gd.remap",
+"off": 392354144,
+"size": 44,
+"flags": 0
+},
+{
+"path": "scripts/lore_book.gdc",
+"off": 208902192,
+"size": 7270,
+"flags": 0
+},
+{
+"path": "scripts/main.gd.remap",
+"off": 392354528,
+"size": 39,
+"flags": 0
+},
+{
+"path": "scripts/main.gdc",
+"off": 209110592,
+"size": 102316,
+"flags": 0
+},
+{
+"path": "scripts/map_artwork.gd.remap",
+"off": 392354480,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/map_artwork.gdc",
+"off": 209107344,
+"size": 3240,
+"flags": 0
+},
+{
+"path": "scripts/map_data.gd.remap",
+"off": 392354432,
+"size": 43,
+"flags": 0
+},
+{
+"path": "scripts/map_data.gdc",
+"off": 209106848,
+"size": 493,
+"flags": 0
+},
+{
+"path": "scripts/muster_store.gd.remap",
+"off": 392352976,
+"size": 47,
+"flags": 0
+},
+{
+"path": "scripts/muster_store.gdc",
+"off": 119472656,
+"size": 9139,
+"flags": 0
+},
+{
+"path": "scripts/muster_view.gd.remap",
+"off": 392352928,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/muster_view.gdc",
+"off": 119448464,
+"size": 24178,
+"flags": 0
+},
+{
+"path": "scripts/objective_ai.gd.remap",
+"off": 392352880,
+"size": 47,
+"flags": 0
+},
+{
+"path": "scripts/objective_ai.gdc",
+"off": 119439152,
+"size": 9306,
+"flags": 0
+},
+{
+"path": "scripts/opening_hand_view.gd.remap",
+"off": 392352816,
+"size": 52,
+"flags": 0
+},
+{
+"path": "scripts/opening_hand_view.gdc",
+"off": 119426464,
+"size": 12678,
+"flags": 0
+},
+{
+"path": "scripts/opponent.gd.remap",
+"off": 392352768,
+"size": 43,
+"flags": 0
+},
+{
+"path": "scripts/opponent.gdc",
+"off": 119405296,
+"size": 21164,
+"flags": 0
+},
+{
+"path": "scripts/order_strip.gd.remap",
+"off": 392352720,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/order_strip.gdc",
+"off": 119403264,
+"size": 2031,
+"flags": 0
+},
+{
+"path": "scripts/personal_campaign.gd.remap",
+"off": 392354368,
+"size": 52,
+"flags": 0
+},
+{
+"path": "scripts/personal_campaign.gdc",
+"off": 209101264,
+"size": 5574,
+"flags": 0
+},
+{
+"path": "scripts/personal_chapter_view.gd.remap",
+"off": 392354304,
+"size": 56,
+"flags": 0
+},
+{
+"path": "scripts/personal_chapter_view.gdc",
+"off": 209097328,
+"size": 3923,
+"flags": 0
+},
+{
+"path": "scripts/rival_portraits.gd.remap",
+"off": 392354240,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/rival_portraits.gdc",
+"off": 209095680,
+"size": 1641,
+"flags": 0
+},
+{
+"path": "scripts/rules_text.gd.remap",
+"off": 392352672,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/rules_text.gdc",
+"off": 119398416,
+"size": 4833,
+"flags": 0
+},
+{
+"path": "scripts/settings_dialog.gd.remap",
+"off": 392352608,
+"size": 50,
+"flags": 0
+},
+{
+"path": "scripts/settings_dialog.gdc",
+"off": 119391776,
+"size": 6634,
+"flags": 0
+},
+{
+"path": "scripts/settings_store.gd.remap",
+"off": 392352544,
+"size": 49,
+"flags": 0
+},
+{
+"path": "scripts/settings_store.gdc",
+"off": 119388880,
+"size": 2883,
+"flags": 0
+},
+{
+"path": "scripts/story_runner.gd.remap",
+"off": 392352496,
+"size": 47,
+"flags": 0
+},
+{
+"path": "scripts/story_runner.gdc",
+"off": 119377568,
+"size": 11308,
+"flags": 0
+},
+{
+"path": "scripts/story_view.gd.remap",
+"off": 392352448,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/story_view.gdc",
+"off": 119360816,
+"size": 16744,
+"flags": 0
+},
+{
+"path": "scripts/tactical_ai.gd.remap",
+"off": 392352400,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/tactical_ai.gdc",
+"off": 119354944,
+"size": 5868,
+"flags": 0
+},
+{
+"path": "scripts/timed_orders.gd.remap",
+"off": 392352352,
+"size": 47,
+"flags": 0
+},
+{
+"path": "scripts/timed_orders.gdc",
+"off": 119352864,
+"size": 2075,
+"flags": 0
+},
+{
+"path": "scripts/training.gd.remap",
+"off": 392352304,
+"size": 43,
+"flags": 0
+},
+{
+"path": "scripts/training.gdc",
+"off": 119341776,
+"size": 11085,
+"flags": 0
+},
+{
+"path": "scripts/training_panel.gd.remap",
+"off": 392352240,
+"size": 49,
+"flags": 0
+},
+{
+"path": "scripts/training_panel.gdc",
+"off": 119338832,
+"size": 2943,
+"flags": 0
+},
+{
+"path": "scripts/trap_rules.gd.remap",
+"off": 392352192,
+"size": 45,
+"flags": 0
+},
+{
+"path": "scripts/trap_rules.gdc",
+"off": 119334880,
+"size": 3949,
+"flags": 0
+},
+{
+"path": "scripts/war_council.gd.remap",
+"off": 392352144,
+"size": 46,
+"flags": 0
+},
+{
+"path": "scripts/war_council.gdc",
+"off": 119305680,
+"size": 29199,
+"flags": 0
+}
+]
+}

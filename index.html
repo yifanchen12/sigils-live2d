@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>纹章与誓约 · 立绘 Live2D-lite 舞台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c0d10'/%3E%3Ccircle cx='16' cy='13' r='5' fill='%23d8b46a'/%3E%3Cpath d='M8 28c1-6 4-9 8-9s7 3 8 9z' fill='%23bfae86'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0c0d10; --panel:#14161c; --line:#262a34; --ink:#e8e4da; --dim:#8b8f9a;
+    --gold:#d8b46a; --gold-dim:#8a7440;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font:14px/1.5 "Source Han Serif SC","Noto Serif SC","Songti SC",serif;
+    display:grid; grid-template-columns:1fr 288px; grid-template-rows:1fr 106px;
+    grid-template-areas:"stage side" "rail rail";
+    overflow:hidden;
+  }
+  #stageWrap{grid-area:stage; position:relative; overflow:hidden;
+    background:
+      radial-gradient(60% 55% at 50% 42%, rgba(216,180,106,.10), rgba(216,180,106,0) 70%),
+      radial-gradient(90% 70% at 50% 120%, rgba(90,120,170,.10), rgba(0,0,0,0) 60%),
+      linear-gradient(#0b0c0f,#08090b);
+  }
+  #stageWrap::after{
+    content:""; position:absolute; left:50%; top:4%; width:1px; height:92%;
+    background:linear-gradient(180deg,transparent,rgba(216,180,106,.10),transparent);
+  }
+  #gl,#overlay{position:absolute; inset:0; width:100%; height:100%; display:block}
+  #overlay{pointer-events:none}
+  #stageHint{position:absolute; left:18px; bottom:14px; color:var(--dim); font-size:12px; letter-spacing:.04em}
+  #stageHint b{color:var(--gold); font-weight:400}
+
+  aside{grid-area:side; border-left:1px solid var(--line); background:var(--panel);
+    padding:16px 16px 14px; overflow-y:auto; display:flex; flex-direction:column; gap:12px}
+  h1{margin:0; font-size:17px; font-weight:500; letter-spacing:.14em}
+  .sub{margin:-8px 0 0; color:var(--dim); font-size:11px; letter-spacing:.06em}
+  .card{border:1px solid var(--line); border-radius:9px; padding:10px 11px; background:#101218}
+  .card h2{margin:0 0 7px; font-size:11px; font-weight:500; color:var(--gold); letter-spacing:.12em}
+  #meta{font-size:11px; color:var(--dim); display:grid; grid-template-columns:auto 1fr; gap:2px 9px}
+  #meta b{color:#c8c2b4; font-weight:400; font-variant-numeric:tabular-nums}
+  .ctl{display:grid; grid-template-columns:64px 1fr; align-items:center; gap:9px; margin:7px 0; font-size:11px; color:#b9b4a8}
+  .ctl:last-child{margin-bottom:1px}
+  .ctl:last-child{margin-bottom:2px}
+  input[type=range]{-webkit-appearance:none; height:2px; background:#2c313c; border-radius:2px; outline:none}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; width:11px; height:11px; border-radius:50%;
+    background:var(--gold); box-shadow:0 0 0 3px rgba(216,180,106,.14)}
+  .row{display:flex; gap:8px; flex-wrap:wrap}
+  button{font:inherit; font-size:12px; color:#c9c4b6; background:#171a22; border:1px solid var(--line);
+    border-radius:7px; padding:6px 11px; cursor:pointer; letter-spacing:.06em; transition:.15s}
+  button:hover{border-color:var(--gold-dim); color:#f0ead9}
+  button.on{background:rgba(216,180,106,.13); border-color:var(--gold-dim); color:#f5eddc}
+  #railBar{grid-area:rail; border-top:1px solid var(--line); background:#0f1116; display:flex; align-items:center; gap:6px;
+    overflow-x:auto; overflow-y:hidden; padding:8px 12px; scrollbar-width:thin}
+  #railBar::-webkit-scrollbar{height:6px}
+  #railBar::-webkit-scrollbar-thumb{background:#2a2f3a; border-radius:3px}
+  .chip{flex:0 0 auto; width:86px; height:86px; border-radius:8px; border:1px solid transparent; cursor:pointer;
+    position:relative; background:linear-gradient(#171a21,#101218); display:grid; place-items:center; transition:.15s}
+  .chip img{max-width:100%; max-height:100%; display:block}
+  .chip:hover{border-color:#3a4150}
+  .chip.on{border-color:var(--gold); box-shadow:0 0 0 1px rgba(216,180,106,.25), 0 6px 18px -8px rgba(216,180,106,.5)}
+  .chip span{position:absolute; left:5px; bottom:3px; font-size:10px; color:#6f7480; font-variant-numeric:tabular-nums}
+  .chip.on span{color:var(--gold)}
+  .foot{color:#5f646f; font-size:11px; line-height:1.7; margin-top:auto}
+  .foot code{color:#8f948f}
+  .tip{color:#6f7480; font-size:11px; line-height:1.65; margin:9px 0 0}
+  .tip code{color:#9aa08f}
+  button.tiny{font-size:11px; padding:4px 8px}
+  #selBar{color:#b9b4a8; font-size:11px; margin-top:8px; min-height:15px}
+  #selBar b{color:var(--gold); font-weight:400}
+</style>
+</head>
+<body>
+
+<div id="stageWrap">
+  <canvas id="gl"></canvas>
+  <canvas id="overlay"></canvas>
+  <div id="stageHint">鼠标移动 <b>转头跟视</b> · <b>← →</b> 切换角色 · <b>R</b> 复位 · 锚点偏了开 <b>校准模式</b>（Esc 退出）</div>
+</div>
+
+<aside>
+  <h1>纹章与誓约</h1>
+  <p class="sub">cast 立绘 · 单图网格变形驱动</p>
+
+  <div class="card">
+    <h2>角色</h2>
+    <div id="meta"></div>
+  </div>
+
+  <div class="card">
+    <h2>参数</h2>
+    <div class="ctl"><label>呼吸</label><input id="sBreathe" type="range" min="0" max="1" step="0.01" value="0.55"></div>
+    <div class="ctl"><label>身摆</label><input id="sSway" type="range" min="0" max="1" step="0.01" value="0.6"></div>
+    <div class="ctl"><label>头部</label><input id="sHead" type="range" min="0" max="1" step="0.01" value="0.55"></div>
+    <div class="ctl"><label>发丝</label><input id="sFlutter" type="range" min="0" max="1" step="0.01" value="0.5"></div>
+    <div class="ctl"><label>速度</label><input id="sSpeed" type="range" min="0.2" max="2" step="0.01" value="1"></div>
+  </div>
+
+  <div class="card">
+    <h2>显示</h2>
+    <div class="row">
+      <button id="bIdle" class="on">待机动作</button>
+      <button id="bLook" class="on">视线跟随</button>
+      <button id="bBones">骨架</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>校准锚点</h2>
+    <div class="row">
+      <button id="bCal">校准模式</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="tiny on" id="bTHead">头心</button>
+      <button class="tiny" id="bTRad">头径</button>
+      <button class="tiny" id="bTNeck">颈</button>
+      <button class="tiny" id="bTHip">胯</button>
+    </div>
+    <div id="selBar">选「头心」后在画布上点击即可重设。</div>
+    <div class="row" style="margin-top:9px">
+      <button class="tiny" id="bExp">导出 overrides</button>
+      <button class="tiny" id="bImp">导入</button>
+      <button class="tiny" id="bClear">还原</button>
+    </div>
+    <input id="fImp" type="file" accept=".json,application/json" hidden>
+    <p class="tip">自动检测在道具较多的立绘上会偏。<b>头心</b>=点头顶椭圆中心；<b>头径</b>=在头的左右侧点一下定横径、在下巴处点一下定纵径；<b>颈</b>/<b>胯</b>=旋转轴心。改动即时生效并存在本地，导出的
+      <code>rig_overrides.json</code> 交给 <code>build_rig.py</code> 可连权重图一起烘焙。</p>
+  </div>
+
+  <div class="foot">
+    模型来源：<code>SigilsAndOaths.pck</code> → <code>cast-XX</code> 立绘剥离。
+    原图未分层，故不驱动眨眼/口型，仅做网格变形。
+  </div>
+</aside>
+
+<div id="railBar"></div>
+
+<script>
+(() => {
+  const canvas = document.getElementById('gl');
+  const overlay = document.getElementById('overlay');
+  const octx = overlay.getContext('2d');
+  const gl = canvas.getContext('webgl2', {alpha: true, antialias: true, premultipliedAlpha: true});
+  if (!gl) { document.body.innerHTML = '<p style="padding:2em;color:#ddd">需要 WebGL2</p>'; return; }
+
+  const VS = `#version 300 es
+  in vec2 aUv;
+  uniform vec2 uSize, uCell, uNeck, uHip, uFit, uTrans, uLook, uHeadSize, uHeadC, uHeadR;
+  uniform float uBreathe, uSway, uHead, uFlutter, uBobLift, uHeadW;
+  uniform sampler2D uWmap;
+  out vec2 vUv;
+
+  vec2 rot(vec2 v, float a){ float c=cos(a), s=sin(a); return vec2(v.x*c - v.y*s, v.x*s + v.y*c); }
+  vec2 rotAround(vec2 p, vec2 o, float a){ return o + rot(p-o, a); }
+
+  void main(){
+    vUv = aUv;
+    vec2 p = aUv * uSize;
+    vec2 hip = uHip;
+
+    float wHeadY = smoothstep(uNeck.y + uSize.y*0.030, uNeck.y - uSize.y*0.030, p.y);
+    // 头部椭球权重：把“转头”限制在头形范围内，避免举起的剑/手臂跟着甩
+    vec2 ed = (p - uHeadC) / uHeadR;
+    float wHead = (1.0 - smoothstep(0.82, 1.30, length(ed))) * wHeadY;
+    float edge = textureLod(uWmap, aUv, 0.0).r;
+
+    // 呼吸：以胯为锚，上身拉伸 + 整体上浮
+    vec2 q = p;
+    float up = max(0.0, (hip.y - p.y)) / max(1.0, uSize.y);
+    q.y -= uBreathe * uSize.y * 0.016 * up * (1.0 - wHead*0.35);
+    q.y -= uBobLift;
+
+    // 身摆：胯为轴的上身侧倾（权重随高度衰减，脚不飘）
+    float angB = uSway * 0.055;
+    float wBody = smoothstep(hip.y + uSize.y*0.08, hip.y - uSize.y*0.22, p.y);
+    float wBodyN = smoothstep(hip.y + uSize.y*0.08, hip.y - uSize.y*0.22, uNeck.y);
+    vec2 neckT = rotAround(uNeck, hip, angB * wBodyN);
+    q = rotAround(q, hip, angB * wBody);
+
+    // 转头：绕颈旋转，并叠加视线位移
+    float angH = uHead * 0.145 + uLook.x * 0.115;
+    q = rotAround(q, neckT, angH * wHead);
+    q += vec2(uLook.x * uHeadSize.x * 0.140, uLook.y * uHeadSize.x * 0.055) * wHead;
+
+    // 发丝 / 衣角：边缘权重驱动的行波
+    float ph = uHeadW;
+    vec2 fl = vec2(sin(ph*2.1 + p.y*0.020 + p.x*0.012),
+                   cos(ph*1.7 + p.y*0.016 - p.x*0.017));
+    float infl = edge * uFlutter * (0.30 + 0.70*wHead) * (0.55 + 0.45*sin(p.y*0.01 + ph));
+    q += fl * infl * vec2(uSize.x*0.014, uSize.y*0.010);
+
+    vec2 cellPx = q * uFit + uTrans;
+    vec2 ndc = vec2(cellPx.x / uCell.x * 2.0 - 1.0, 1.0 - cellPx.y / uCell.y * 2.0);
+    gl_Position = vec4(ndc, 0.0, 1.0);
+  }`;
+
+  const FS = `#version 300 es
+  precision highp float;
+  in vec2 vUv;
+  uniform sampler2D uTex;
+  uniform float uAlpha;
+  out vec4 o;
+  void main(){
+    vec4 c = texture(uTex, vUv);
+    o = vec4(c.rgb, c.a) * uAlpha;
+  }`;
+
+  function sh(type, src){
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(s), src);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, sh(gl.VERTEX_SHADER, VS));
+  gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FS));
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) console.error(gl.getProgramInfoLog(prog));
+
+  const U = {};
+  ['uSize','uCell','uNeck','uHip','uFit','uTrans','uLook','uHeadSize','uHeadC','uHeadR','uBreathe','uSway','uHead',
+   'uFlutter','uBobLift','uHeadW','uWmap','uTex','uAlpha'].forEach(n => U[n] = gl.getUniformLocation(prog, n));
+
+  // ---- 网格 ----
+  const GRID = 44;
+  const verts = [], idx = [];
+  for (let y = 0; y <= GRID; y++) for (let x = 0; x <= GRID; x++) verts.push(x/GRID, y/GRID);
+  for (let y = 0; y < GRID; y++) for (let x = 0; x < GRID; x++) {
+    const a = y*(GRID+1)+x, b = a+1, c = a+GRID+1, d = c+1;
+    idx.push(a,c,b, b,c,d);
+  }
+  const vbo = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, vbo);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(verts), gl.STATIC_DRAW);
+  const ibo = gl.createBuffer();
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ibo);
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint32Array(idx), gl.STATIC_DRAW);
+  const vao = gl.createVertexArray();
+  gl.bindVertexArray(vao);
+  gl.bindBuffer(gl.ARRAY_BUFFER, vbo);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ibo);
+
+  // ---- 状态 ----
+  const OVK = 'sigils.rigOverrides.v1';
+  const state = {
+    models: [], cur: 0,
+    breathe: .55, sway: .6, head: .55, flutter: .5, speed: 1,
+    idle: true, look: true, bones: false,
+    mx: 0, my: 0, lx: 0, ly: 0, pause: -1,
+    calib: false, calTarget: 'head', ov: {}, fit: null
+  };
+  try { state.ov = JSON.parse(localStorage.getItem(OVK) || '{}') || {}; } catch (e) { state.ov = {}; }
+  const saveOV = () => { try { localStorage.setItem(OVK, JSON.stringify(state.ov)); } catch (e) {} };
+
+  /** 自动锚点 + 人工覆盖。headR 的 1.08/1.22 膨胀只加在自动值上，manual 直接采用。 */
+  function anchorsOf(m) {
+    const manual = m.anchor === 'manual';
+    const b = {
+      headC: [m.headC ? m.headC[0] : m.headCx, m.headC ? m.headC[1] : (m.top + m.neck[1]) * 0.5],
+      headR: [(m.headR ? m.headR[0] : m.headW * 0.5) * (manual ? 1 : 1.08),
+              (m.headR ? m.headR[1] : Math.max(8, (m.neck[1] - m.top) * 0.5)) * (manual ? 1 : 1.22)],
+      neck: [m.neck[0], m.neck[1]],
+      hip: [m.hip[0], m.hip[1]]
+    };
+    const o = state.ov[m.id];
+    if (o) for (const k of ['headC', 'headR', 'neck', 'hip']) {
+      if (Array.isArray(o[k]) && o[k].length === 2) b[k] = [+o[k][0], +o[k][1]];
+    }
+    return b;
+  }
+  const calibrated = m => !!(m && state.ov[m.id]);
+  const TARGETS = {head: '头心', rad: '头径', neck: '颈点', hip: '胯点'};
+
+  const texCache = new Map();
+  const wmapCache = new Map();
+  let time = 0, last = performance.now();
+
+  function loadTex(url, mip){
+    return new Promise((res, rej) => {
+      const img = new Image();
+      img.onload = () => {
+        const t = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, t);
+        gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        if (mip) gl.generateMipmap(gl.TEXTURE_2D);
+        res(t);
+      };
+      img.onerror = rej;
+      img.src = url;
+    });
+  }
+
+  async function ensure(m){
+    if (!texCache.has(m.id)) texCache.set(m.id, loadTex('models/' + m.file, true));
+    if (!wmapCache.has(m.id)) wmapCache.set(m.id, loadTex('models/' + m.wmap, false));
+    return [await texCache.get(m.id), await wmapCache.get(m.id)];
+  }
+
+  function resize(){
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const r = canvas.getBoundingClientRect();
+    const w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h;
+      overlay.width = w; overlay.height = h;
+    }
+  }
+
+  function draw(m, tex, wmap, t){
+    const cw = canvas.width, ch = canvas.height;
+    gl.viewport(0, 0, cw, ch);
+    gl.useProgram(prog);
+
+    const s = Math.min(cw / m.w, ch / m.h) * 0.94;
+    const tx = (cw - m.w * s) / 2, ty = (ch - m.h * s) / 2;
+
+    const seed = m.index * 0.737;
+    const tt = t * state.speed;
+    const breathe = (0.5 + 0.5*Math.sin(tt*1.15 + seed)) * state.breathe;
+    const sway    = Math.sin(tt*0.58 + seed*1.6) * state.sway;
+    const head    = (Math.sin(tt*0.44 + seed*0.9)*0.75 + Math.sin(tt*0.19 + seed)*0.25) * state.head;
+    const flutter = (0.55 + 0.45*Math.sin(tt*1.6 + seed*2.1)) * state.flutter;
+    const bob     = (Math.sin(tt*1.15 + seed)*0.5 + 0.5) * state.breathe * m.h * 0.004;
+
+    const lookX = state.look ? state.lx : 0;
+    const lookY = state.look ? state.ly : 0;
+
+    const A = anchorsOf(m);
+    gl.uniform2f(U.uSize, m.w, m.h);
+    gl.uniform2f(U.uCell, cw, ch);
+    gl.uniform2f(U.uNeck, A.neck[0], A.neck[1]);
+    gl.uniform2f(U.uHip, A.hip[0], A.hip[1]);
+    gl.uniform2f(U.uFit, s, s);
+    gl.uniform2f(U.uTrans, tx, ty);
+    gl.uniform2f(U.uLook, lookX, lookY);
+    gl.uniform2f(U.uHeadSize, m.headW, m.headW);
+    gl.uniform2f(U.uHeadC, A.headC[0], A.headC[1]);
+    gl.uniform2f(U.uHeadR, Math.max(6, A.headR[0]), Math.max(6, A.headR[1]));
+    gl.uniform1f(U.uBreathe, breathe);
+    gl.uniform1f(U.uSway, sway);
+    gl.uniform1f(U.uHead, head);
+    gl.uniform1f(U.uFlutter, flutter);
+    gl.uniform1f(U.uBobLift, bob);
+    gl.uniform1f(U.uHeadW, tt + seed * 6.0);
+    gl.uniform1f(U.uAlpha, 1);
+
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.uniform1i(U.uTex, 0);
+    gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, wmap);
+    gl.uniform1i(U.uWmap, 1);
+
+    gl.bindVertexArray(vao);
+    gl.drawElements(gl.TRIANGLES, idx.length, gl.UNSIGNED_INT, 0);
+    state.fit = { s, tx, ty };
+    return state.fit;
+  }
+
+  function drawOverlay(m, fit) {
+    const bw = canvas.getBoundingClientRect().width || 1;
+    const dpr = canvas.width / bw;
+    octx.setTransform(1, 0, 0, 1, 0, 0);
+    octx.clearRect(0, 0, overlay.width, overlay.height);
+    if (!state.bones && !state.calib) return;
+    const A = anchorsOf(m);
+    const P = p => [p[0] * fit.s + fit.tx, p[1] * fit.s + fit.ty];
+    const [px, py] = P(A.neck), [hx, hy] = P(A.hip), [cx2, cy2] = P(A.headC);
+    const rx = Math.max(3, A.headR[0] * fit.s), ry = Math.max(3, A.headR[1] * fit.s);
+    const lw = dpr;
+
+    octx.lineWidth = lw;
+    octx.strokeStyle = 'rgba(216,180,106,.55)';
+    octx.beginPath(); octx.moveTo(px, py); octx.lineTo(hx, hy); octx.stroke();
+
+    octx.strokeStyle = state.calib ? 'rgba(92,230,230,.95)' : 'rgba(120,200,160,.40)';
+    octx.beginPath(); octx.ellipse(cx2, cy2, rx, ry, 0, 0, 7); octx.stroke();
+
+    if (state.calib) {
+      octx.setLineDash([4 * lw, 4 * lw]);
+      octx.strokeStyle = 'rgba(92,230,230,.45)';
+      octx.beginPath();
+      octx.moveTo(cx2 - rx, cy2); octx.lineTo(cx2 + rx, cy2);
+      octx.moveTo(cx2, cy2 - ry); octx.lineTo(cx2, cy2 + ry);
+      octx.stroke(); octx.setLineDash([]);
+      octx.strokeStyle = 'rgba(92,230,230,.20)';
+      octx.beginPath();
+      octx.moveTo(cx2, 0); octx.lineTo(cx2, overlay.height);
+      octx.stroke();
+    }
+
+    const dot = (x, y, col, r) => {
+      octx.fillStyle = col; octx.beginPath(); octx.arc(x, y, r * lw, 0, 7); octx.fill();
+      octx.strokeStyle = 'rgba(10,11,14,.75)'; octx.lineWidth = lw;
+      octx.beginPath(); octx.arc(x, y, r * lw, 0, 7); octx.stroke();
+    };
+    dot(px, py, '#e5533d', 4.5);
+    dot(hx, hy, '#4d8fd6', 4.5);
+    dot(cx2, cy2, '#5ce6e6', 4.5);
+
+    octx.font = `${11 * lw}px ui-monospace,SFMono-Regular,monospace`;
+    octx.fillStyle = 'rgba(230,226,216,.85)';
+    octx.textBaseline = 'middle';
+    octx.fillText('head', cx2 + rx + 4 * lw, cy2);
+    octx.fillStyle = 'rgba(229,83,61,.95)';
+    octx.fillText('neck', px + 7 * lw, py);
+    octx.fillStyle = 'rgba(77,143,214,.95)';
+    octx.fillText('hip', hx + 7 * lw, hy);
+  }
+
+  async function frame(now){
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    time = state.pause >= 0 ? state.pause : time + dt;
+    const m = state.models[state.cur];
+    if (m) {
+      resize();
+      const tgtX = state.calib ? 0 : state.mx, tgtY = state.calib ? 0 : state.my;
+      const lk = state.look ? 0.10 : 0.06;
+      state.lx += (tgtX - state.lx) * lk;
+      state.ly += (tgtY - state.ly) * lk;
+      gl.clearColor(0, 0, 0, 0);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+      const [tex, wmap] = await ensure(m);
+      // 校准模式下把姿态钉在 t=0，避免点击时目标在动
+      const fit = draw(m, tex, wmap, (state.idle && !state.calib) ? time : 0);
+      drawOverlay(m, fit);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function refreshMeta(){
+    const m = state.models[state.cur];
+    if (!m) return;
+    const A = anchorsOf(m);
+    const anc = calibrated(m) ? '手动校准 · 本地'
+              : (m.anchor === 'manual' ? '手动校准 · 烘焙'
+              : (m.anchor === 'skin' ? '自动 · 肤色' : '自动 · 兜底'));
+    document.getElementById('meta').innerHTML =
+      `<span>编号</span><b>${m.id.toUpperCase()} · #${String(m.index).padStart(2,'0')}</b>
+       <span>图源</span><b>${m.sheet} / lane ${m.lane+1}</b>
+       <span>尺寸</span><b>${m.w} × ${m.h}</b>
+       <span>锚点</span><b>${anc}</b>
+       <span>颈点</span><b>${A.neck[0].toFixed(0)}, ${A.neck[1].toFixed(0)}</b>
+       <span>胯点</span><b>${A.hip[0].toFixed(0)}, ${A.hip[1].toFixed(0)}</b>
+       <span>头心</span><b>${A.headC[0].toFixed(0)}, ${A.headC[1].toFixed(0)}</b>
+       <span>头径</span><b>${A.headR[0].toFixed(0)}, ${A.headR[1].toFixed(0)}</b>`;
+    const nCal = Object.keys(state.ov).length;
+    const bar = document.getElementById('selBar');
+    if (bar) bar.innerHTML = state.calib
+      ? `正在校准 <b>${m.id.toUpperCase()}</b> · ${TARGETS[state.calTarget]} · 已校准 <b>${nCal}</b> 个角色`
+      : (nCal ? `已校准 <b>${nCal}</b> 个角色（存于 localStorage）` : '选「头心」后在画布上点击即可重设。');
+    document.querySelectorAll('.chip').forEach((c,i)=>c.classList.toggle('on', i===state.cur));
+    const on = document.querySelector('.chip.on');
+    if (on) on.scrollIntoView({inline:'center', block:'nearest', behavior:'smooth'});
+  }
+
+  function buildRail(){
+    const bar = document.getElementById('railBar');
+    state.models.forEach((m, i) => {
+      const d = document.createElement('div');
+      d.className = 'chip';
+      d.innerHTML = `<img src="thumbs/${m.id}.png" alt="${m.id}"><span>${String(m.index+1).padStart(2,'0')}</span>`;
+      d.onclick = () => { state.cur = i; refreshMeta(); };
+      bar.appendChild(d);
+    });
+  }
+
+  /** 屏幕坐标 → 模型本地像素 */
+  function toModel(ev) {
+    const f = state.fit;
+    if (!f) return null;
+    const r = canvas.getBoundingClientRect();
+    const k = canvas.width / (r.width || 1);
+    const mx = ((ev.clientX - r.left) * k - f.tx) / f.s;
+    const my = ((ev.clientY - r.top) * k - f.ty) / f.s;
+    const m = state.models[state.cur];
+    if (!m) return null;
+    return [Math.max(0, Math.min(m.w, mx)), Math.max(0, Math.min(m.h, my))];
+  }
+
+  function setAnchor(pt) {
+    const m = state.models[state.cur];
+    if (!m || !pt) return;
+    const o = state.ov[m.id] || (state.ov[m.id] = {});
+    const A = anchorsOf(m);
+    const p = [+pt[0].toFixed(1), +pt[1].toFixed(1)];
+    if (state.calTarget === 'head') o.headC = p;
+    else if (state.calTarget === 'neck') o.neck = p;
+    else if (state.calTarget === 'hip') o.hip = p;
+    else {
+      // 头径：横向点得多就定横径，纵向点得多就定纵径，另一轴保持不变
+      const dx = Math.abs(p[0] - A.headC[0]), dy = Math.abs(p[1] - A.headC[1]);
+      o.headR = dx >= dy
+        ? [+Math.max(4, dx).toFixed(1), +A.headR[1].toFixed(1)]
+        : [+A.headR[0].toFixed(1), +Math.max(4, dy).toFixed(1)];
+    }
+    saveOV();
+    refreshMeta();
+  }
+
+  function setTarget(k) {
+    state.calTarget = k;
+    ['head', 'rad', 'neck', 'hip'].forEach(t =>
+      document.getElementById('bT' + t[0].toUpperCase() + t.slice(1)).classList.toggle('on', t === k));
+    refreshMeta();
+  }
+
+  function setCalib(on) {
+    state.calib = on;
+    document.getElementById('bCal').classList.toggle('on', on);
+    document.getElementById('bCal').textContent = on ? '校准中…' : '校准模式';
+    if (!on) { state.mx = state.my = 0; }
+    refreshMeta();
+  }
+
+  function bind(){
+    const s = id => document.getElementById(id);
+    s('sBreathe').oninput = e => state.breathe = +e.target.value;
+    s('sSway').oninput = e => state.sway = +e.target.value;
+    s('sHead').oninput = e => state.head = +e.target.value;
+    s('sFlutter').oninput = e => state.flutter = +e.target.value;
+    s('sSpeed').oninput = e => state.speed = +e.target.value;
+    s('bIdle').onclick = e => { state.idle = !state.idle; e.target.classList.toggle('on', state.idle); };
+    s('bLook').onclick = e => { state.look = !state.look; e.target.classList.toggle('on', state.look); };
+    s('bBones').onclick = e => { state.bones = !state.bones; e.target.classList.toggle('on', state.bones); };
+
+    // ---- 校准 ----
+    s('bCal').onclick = () => setCalib(!state.calib);
+    s('bTHead').onclick = () => setTarget('head');
+    s('bTRad').onclick = () => setTarget('rad');
+    s('bTNeck').onclick = () => setTarget('neck');
+    s('bTHip').onclick = () => setTarget('hip');
+    s('bClear').onclick = () => {
+      const m = state.models[state.cur];
+      if (m && state.ov[m.id]) { delete state.ov[m.id]; saveOV(); }
+      refreshMeta();
+    };
+    s('bExp').onclick = () => {
+      const keys = Object.keys(state.ov).sort();
+      if (!keys.length) { alert('还没有任何校准数据。'); return; }
+      const out = {};
+      keys.forEach(k => out[k] = state.ov[k]);
+      console.log('[rig_overrides] ' + JSON.stringify(out));
+      const blob = new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'rig_overrides.json';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    };
+    s('bImp').onclick = () => s('fImp').click();
+    s('fImp').onchange = async e => {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      try {
+        const j = JSON.parse(await f.text());
+        Object.keys(j).forEach(k => { if (j[k] && typeof j[k] === 'object') state.ov[k] = j[k]; });
+        saveOV(); refreshMeta();
+      } catch (err) { alert('读取失败：' + err.message); }
+      e.target.value = '';
+    };
+
+    const wrap = document.getElementById('stageWrap');
+    let dragging = false;
+    wrap.addEventListener('pointermove', ev => {
+      if (state.calib) {
+        if (dragging) setAnchor(toModel(ev));
+        return;
+      }
+      const r = canvas.getBoundingClientRect();
+      state.mx = ((ev.clientX - r.left) / r.width) * 2 - 1;
+      state.my = ((ev.clientY - r.top) / r.height) * 2 - 1;
+    });
+    wrap.addEventListener('pointerdown', ev => {
+      if (!state.calib) return;
+      dragging = true;
+      wrap.setPointerCapture?.(ev.pointerId);
+      setAnchor(toModel(ev));
+      ev.preventDefault();
+    });
+    wrap.addEventListener('pointerup', () => { dragging = false; });
+    wrap.addEventListener('pointercancel', () => { dragging = false; });
+    wrap.addEventListener('pointerleave', () => { if (!state.calib) { state.mx = 0; state.my = 0; } });
+    addEventListener('keydown', ev => {
+      if (ev.key === 'Escape' && state.calib) { setCalib(false); return; }
+      if (ev.key === 'ArrowRight') { state.cur = (state.cur + 1) % state.models.length; refreshMeta(); }
+      if (ev.key === 'ArrowLeft') { state.cur = (state.cur - 1 + state.models.length) % state.models.length; refreshMeta(); }
+      if (ev.key === 'r' || ev.key === 'R') { state.mx = state.my = 0; state.lx = state.ly = 0; }
+    });
+  }
+
+  (async function boot(){
+    const idx = await (await fetch('models/index.json')).json();
+    state.models = idx.models;
+
+    // URL 预设：?id=0&breathe=1&sway=1&head=1&flutter=1&bones=1&pause=2.0&lookx=.6&looky=0
+    const q = new URLSearchParams(location.search);
+    // ?reset=1 清掉浏览器里存的校准值，只看 index.json 烘焙结果
+    if (q.get('reset') === '1') { state.ov = {}; saveOV(); }
+    if (q.has('breathe')) state.breathe = +q.get('breathe');
+    if (q.has('sway')) state.sway = +q.get('sway');
+    if (q.has('head')) state.head = +q.get('head');
+    if (q.has('flutter')) state.flutter = +q.get('flutter');
+    if (q.has('speed')) state.speed = +q.get('speed');
+    if (q.has('bones')) state.bones = q.get('bones') !== '0';
+    if (q.has('idle')) state.idle = q.get('idle') !== '0';
+    if (q.has('look')) state.look = q.get('look') !== '0';
+    if (q.has('pause')) state.pause = +q.get('pause');
+    if (q.has('lookx')) { state.mx = +q.get('lookx'); state.lx = state.mx; }
+    if (q.has('looky')) { state.my = +q.get('looky'); state.ly = state.my; }
+    ['sBreathe','sSway','sHead','sFlutter','sSpeed'].forEach((k, i) => {
+      const key = ['breathe','sway','head','flutter','speed'][i];
+      if (q.has(key)) document.getElementById(k).value = state[key];
+    });
+
+    buildRail();
+    bind();
+    if (q.has('id')) state.cur = Math.max(0, Math.min(state.models.length - 1, +q.get('id')));
+    else state.cur = 0;
+    document.getElementById('bBones').classList.toggle('on', state.bones);
+    document.getElementById('bIdle').classList.toggle('on', state.idle);
+    document.getElementById('bLook').classList.toggle('on', state.look);
+    if (q.has('cal')) setCalib(q.get('cal') !== '0');
+    refreshMeta();
+    requestAnimationFrame(t => { last = t; frame(t); });
+  })();
+})();
+</script>
+</body>
+</html>
